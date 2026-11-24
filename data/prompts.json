@@ -868,7 +868,7 @@
        {
         "w": "call off / cancel classes",
         "zh": "停課",
-        "src": "100年學測 Q5、92年學測 Q1、85年推薦甄選 Q15",
+        "src": "100年學測 Q5、92年學測 Q1、85年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0290",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0151",
@@ -946,7 +946,7 @@
        {
         "w": "for one's own safety",
         "zh": "為了自身安全（不用 safe）",
-        "src": "86年推薦甄選 Q2",
+        "src": "86年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0042"
         ]
@@ -995,7 +995,7 @@
        {
         "w": "be delayed",
         "zh": "（班機、班次）延誤",
-        "src": "85年推薦甄選 Q18",
+        "src": "85年學測 Q18",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0038"
         ]
@@ -1663,7 +1663,7 @@
        {
         "w": "make efficient use of",
         "zh": "有效率地運用",
-        "src": "88年推薦甄選 Q9",
+        "src": "88年學測 Q9",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0084"
         ]
@@ -1857,7 +1857,7 @@
        {
         "w": "artificial",
         "zh": "歷屆試題考的是「人造的」（artificial flavors 人工香料）。artificial intelligence 是同一個意思的另一個搭配",
-        "src": "93年學測 Q8、87年推薦甄選 Q5、85年聯考 Q9",
+        "src": "93年學測 Q8、87年學測 Q5、85年聯考 Q9",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0188",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0065",
@@ -2254,7 +2254,7 @@
        {
         "w": "ambiguous",
         "zh": "模稜兩可的",
-        "src": "88年推薦甄選 Q1",
+        "src": "88年學測 Q1",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0076"
         ]
@@ -2279,7 +2279,7 @@
        {
         "w": "expressive",
         "zh": "有表達力的",
-        "src": "108年學測 Q7、104年學測 Q3、98年指考參考試卷（99 課綱適用） Q8、86年推薦甄選 Q6",
+        "src": "108年學測 Q7、104年學測 Q3、98年指考參考試卷（99 課綱適用） Q8、86年學測 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0412",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0348",
@@ -2298,7 +2298,7 @@
        {
         "w": "emotionally",
         "zh": "在情緒上",
-        "src": "88年推薦甄選 Q10",
+        "src": "88年學測 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0085"
         ]
@@ -2314,7 +2314,7 @@
        {
         "w": "out of courtesy",
         "zh": "出於禮貌",
-        "src": "96年指考 Q2、85年推薦甄選 Q4",
+        "src": "96年指考 Q2、85年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0164",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0024"
@@ -3377,7 +3377,7 @@
        {
         "w": "courtesy",
         "zh": "禮貌、為人著想",
-        "src": "96年指考 Q2、85年推薦甄選 Q4",
+        "src": "96年指考 Q2、85年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0164",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0024"
@@ -3561,7 +3561,7 @@
        {
         "w": "the fragrance of flowers",
         "zh": "花香（a sweet fragrance 淡淡的香氣。芳香療法是 aromatherapy，不是 fragrance therapy）",
-        "src": "98年學測 Q11、97年學測 Q6、94年指考 Q5、84年推薦甄選 Q19",
+        "src": "98年學測 Q11、97年學測 Q6、94年指考 Q5、84年學測 Q19",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0266",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0246",
@@ -4270,7 +4270,7 @@
        {
         "w": "adapt to + N",
         "zh": "適應（環境、做法）",
-        "src": "104年指考 Q10、88年推薦甄選 Q4、81年聯考 Q8",
+        "src": "104年指考 Q10、88年學測 Q4、81年聯考 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0080",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0079",
@@ -4450,7 +4450,7 @@
        {
         "w": "efficient",
         "zh": "有效率的",
-        "src": "107年學測 Q15、101年學測 Q7、89年聯考 Q13、88年推薦甄選 Q9、88年聯考 Q3",
+        "src": "107年學測 Q15、101年學測 Q7、89年聯考 Q13、88年學測 Q9、88年聯考 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0405",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0307",
@@ -4462,7 +4462,7 @@
        {
         "w": "instructions",
         "zh": "說明、指示（複數）",
-        "src": "87年推薦甄選 Q1",
+        "src": "87年學測 Q1",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0061"
         ]
@@ -5256,7 +5256,7 @@
        {
         "w": "campus safety",
         "zh": "校園安全",
-        "src": "86年推薦甄選 Q2",
+        "src": "86年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0042"
         ]
@@ -5264,7 +5264,7 @@
        {
         "w": "safety",
         "zh": "安全",
-        "src": "86年推薦甄選 Q2",
+        "src": "86年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0042"
         ]
@@ -5677,7 +5677,7 @@
        {
         "w": "on purpose",
         "zh": "故意",
-        "src": "88年推薦甄選 Q14",
+        "src": "88年學測 Q14",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0089"
         ]
@@ -5695,7 +5695,7 @@
        {
         "w": "apologize to sb for + N／V-ing",
         "zh": "為某件事向某人道歉",
-        "src": "85年推薦甄選 Q5",
+        "src": "85年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0025"
         ]
@@ -7689,7 +7689,7 @@
        {
         "w": "display + N",
         "zh": "展出、陳列",
-        "src": "103年學測 Q7、100年學測 Q8、90年學測 Q10、84年推薦甄選 Q12、84年聯考 Q6",
+        "src": "103年學測 Q7、100年學測 Q8、90年學測 Q10、84年學測 Q12、84年聯考 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0337",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0293",
@@ -8199,7 +8199,7 @@
        {
         "w": "at a snail's pace",
         "zh": "慢得像蝸牛在爬（歷屆試題考的是 at this slow pace，pace 前面用 at）",
-        "src": "87年推薦甄選 Q8",
+        "src": "87年學測 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0068"
         ]
@@ -8207,7 +8207,7 @@
        {
         "w": "impatient / impatiently",
         "zh": "不耐煩的／不耐煩地",
-        "src": "93年敏督利颱風受災地區考生補救考試 Q8、86年聯考 Q3、84年推薦甄選 Q13",
+        "src": "93年敏督利颱風受災地區考生補救考試 Q8、86年聯考 Q3、84年學測 Q13",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0098",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0276",
@@ -8227,7 +8227,7 @@
        {
         "w": "be delayed by + N",
         "zh": "因為…而延誤",
-        "src": "85年推薦甄選 Q18",
+        "src": "85年學測 Q18",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0038"
         ]
@@ -8913,7 +8913,7 @@
        {
         "w": "sentimental",
         "zh": "多愁善感的、容易感傷的",
-        "src": "93年指考 Q8、87年推薦甄選 Q6",
+        "src": "93年指考 Q8、87年學測 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0200",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0066"
@@ -8922,7 +8922,7 @@
        {
         "w": "emotionally dependent",
         "zh": "在情感上依賴別人的",
-        "src": "88年推薦甄選 Q10",
+        "src": "88年學測 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0085"
         ]
@@ -9220,7 +9220,7 @@
        {
         "w": "be accustomed to + N / V-ing",
         "zh": "習慣於…（to 是介系詞，後面不接原形動詞）",
-        "src": "98年指考參考試卷（99 課綱適用） Q5、83年推薦甄選 Q2",
+        "src": "98年指考參考試卷（99 課綱適用） Q5、83年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0338",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0002"
@@ -10221,7 +10221,7 @@
        {
         "w": "pay sb a compliment",
         "zh": "稱讚某人（compliment 是可數名詞，也可以說 give sb compliments）",
-        "src": "107年指考 Q4、93年學測 Q10、87年推薦甄選 Q3",
+        "src": "107年指考 Q4、93年學測 Q10、87年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0044",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0190",
@@ -10740,7 +10740,7 @@
        {
         "w": "follow the instructions",
         "zh": "照著指示做",
-        "src": "87年推薦甄選 Q1、87年聯考 Q9、86年聯考 Q8",
+        "src": "87年學測 Q1、87年聯考 Q9、86年聯考 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0061",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0272",
@@ -10773,7 +10773,7 @@
        {
         "w": "get discouraged",
         "zh": "灰心、氣餒",
-        "src": "96年學測 Q8、84年推薦甄選 Q15",
+        "src": "96年學測 Q8、84年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0233",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0015"
@@ -11418,7 +11418,7 @@
        {
         "w": "cautiously",
         "zh": "小心地",
-        "src": "98年指考 Q5、86年推薦甄選 Q3",
+        "src": "98年指考 Q5、86年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0147",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0043"
@@ -12662,7 +12662,7 @@
        {
         "w": "a common courtesy / out of courtesy",
         "zh": "一種基本禮節／出於禮貌（out of 不用 from）",
-        "src": "96年指考 Q2、85年推薦甄選 Q4",
+        "src": "96年指考 Q2、85年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0164",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0024"
@@ -12671,7 +12671,7 @@
        {
         "w": "commute to school / work",
         "zh": "通勤上學、上班",
-        "src": "105年指考 Q2、85年推薦甄選 Q2",
+        "src": "105年指考 Q2、85年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0062",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0022"
@@ -12997,7 +12997,7 @@
        {
         "w": "invisible",
         "zh": "看不見的、隱形的",
-        "src": "84年推薦甄選 Q20",
+        "src": "84年學測 Q20",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0020"
         ]
@@ -13046,7 +13046,7 @@
        {
         "w": "recall + N",
         "zh": "回想起…（後面直接接名詞或 what 子句）",
-        "src": "87年推薦甄選 Q9、83年聯考 Q5",
+        "src": "87年學測 Q9、83年聯考 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0069",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0308"
@@ -13649,7 +13649,7 @@
        {
         "w": "concern",
         "zh": "擔心、關心（out of concern for sb 出於對某人的關心）",
-        "src": "87年推薦甄選 Q2、87年推薦甄選 Q3",
+        "src": "87年學測 Q2、87年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0062",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0063"
@@ -14263,7 +14263,7 @@
        {
         "w": "strengthen",
         "zh": "強化、使更有力",
-        "src": "106年指考 Q4、93年學測 Q1、84年推薦甄選 Q18、83年聯考 Q9",
+        "src": "106年指考 Q4、93年學測 Q1、84年學測 Q18、83年聯考 Q9",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0054",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0181",
@@ -14327,7 +14327,7 @@
        {
         "w": "individually",
         "zh": "個別地、以個人身分",
-        "src": "105年學測 Q15、100年指考 Q4、98年學測 Q12、98年指考參考試卷（99 課綱適用） Q3、93年指考 Q10、87年推薦甄選 Q4、83年聯考 Q10",
+        "src": "105年學測 Q15、100年指考 Q4、98年學測 Q12、98年指考參考試卷（99 課綱適用） Q3、93年指考 Q10、87年學測 Q4、83年聯考 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0375",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0126",
@@ -14852,7 +14852,7 @@
        {
         "w": "identity",
         "zh": "身分",
-        "src": "105年學測 Q3、98年學測 Q11、88年推薦甄選 Q5",
+        "src": "105年學測 Q3、98年學測 Q11、88年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0363",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0266",
@@ -14898,7 +14898,7 @@
        {
         "w": "passionately",
         "zh": "熱情地、投入地",
-        "src": "88年推薦甄選 Q10",
+        "src": "88年學測 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0085"
         ]
@@ -14906,7 +14906,7 @@
        {
         "w": "disturb",
         "zh": "打擾、吵到",
-        "src": "112年學測 Q9、83年推薦甄選 Q3",
+        "src": "112年學測 Q9、83年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0469",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0003"
@@ -14924,7 +14924,7 @@
        {
         "w": "complaint",
         "zh": "抱怨、投訴（make a complaint 投訴）",
-        "src": "109年指考補考 Q3、98年學測 Q7、84年推薦甄選 Q14、82年聯考 Q2",
+        "src": "109年指考補考 Q3、98年學測 Q7、84年學測 Q14、82年聯考 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0013",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0262",
@@ -14962,7 +14962,7 @@
        {
         "w": "apologize to sb for + N",
         "zh": "為了…向某人道歉",
-        "src": "85年推薦甄選 Q5",
+        "src": "85年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0025"
         ]
@@ -15150,7 +15150,7 @@
        {
         "w": "courtesy",
         "zh": "禮貌（歷屆試題考的是替後面的人扶門）",
-        "src": "96年指考 Q2、85年推薦甄選 Q4",
+        "src": "96年指考 Q2、85年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0164",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0024"
@@ -15159,7 +15159,7 @@
        {
         "w": "compliment",
         "zh": "稱讚（give sb compliments 稱讚某人）",
-        "src": "107年指考 Q4、93年學測 Q10、87年推薦甄選 Q3",
+        "src": "107年指考 Q4、93年學測 Q10、87年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0044",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0190",
@@ -15429,7 +15429,7 @@
        {
         "w": "sentimental",
         "zh": "感傷的、多愁善感的",
-        "src": "93年指考 Q8、87年推薦甄選 Q6",
+        "src": "93年指考 Q8、87年學測 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0200",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0066"
@@ -15483,7 +15483,7 @@
        {
         "w": "present",
         "zh": "頒發、頒給（present A to B／present B with A）",
-        "src": "88年推薦甄選 Q3",
+        "src": "88年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0078"
         ]
@@ -16180,7 +16180,7 @@
        {
         "w": "hesitate to + V",
         "zh": "猶豫著要不要做…（不接 V-ing）",
-        "src": "99年學測 Q5、87年推薦甄選 Q2",
+        "src": "99年學測 Q5、87年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0275",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0062"
@@ -16524,7 +16524,7 @@
        {
         "w": "relief",
         "zh": "鬆一口氣、寬慰（a sigh of relief）",
-        "src": "101年學測 Q6、88年推薦甄選 Q7",
+        "src": "101年學測 Q6、88年學測 Q7",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0306",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0082"
@@ -16565,7 +16565,7 @@
        {
         "w": "don't hesitate to + V",
         "zh": "儘管…、不必客氣",
-        "src": "87年推薦甄選 Q2",
+        "src": "87年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0062"
         ]
@@ -17997,7 +17997,7 @@
        {
         "w": "raise",
         "zh": "撫養、帶大",
-        "src": "85年推薦甄選 Q18",
+        "src": "85年學測 Q18",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0038"
         ]
@@ -18605,7 +18605,7 @@
        {
         "w": "contact",
         "zh": "聯絡",
-        "src": "108年學測 Q14、83年推薦甄選 Q5",
+        "src": "108年學測 Q14、83年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0419",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0005"
@@ -18683,7 +18683,7 @@
        {
         "w": "apologize to sb for + N",
         "zh": "為了…向某人道歉",
-        "src": "85年推薦甄選 Q5",
+        "src": "85年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0025"
         ]
@@ -19190,7 +19190,7 @@
        {
         "w": "impress",
         "zh": "使印象深刻（be impressed by + N）",
-        "src": "107年學測 Q10、104年學測 Q11、84年推薦甄選 Q15",
+        "src": "107年學測 Q10、104年學測 Q11、84年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0400",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0356",
@@ -19277,7 +19277,7 @@
        {
         "w": "persuasive",
         "zh": "有說服力的",
-        "src": "110年學測 Q6、107年學測 Q7、102年指考 Q10、92年指考 Q1、88年聯考 Q10、87年推薦甄選 Q5、86年推薦甄選 Q6",
+        "src": "110年學測 Q6、107年學測 Q7、102年指考 Q10、92年指考 Q1、88年聯考 Q10、87年學測 Q5、86年學測 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0441",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0397",
@@ -19328,7 +19328,7 @@
        {
         "w": "appeal",
         "zh": "吸引（appeal to sb）",
-        "src": "99年指考 Q2、84年推薦甄選 Q18",
+        "src": "99年指考 Q2、84年學測 Q18",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0134",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0018"
@@ -19819,7 +19819,7 @@
        {
         "w": "wander",
         "zh": "到處閒晃、遊蕩",
-        "src": "115年學測 Q6、103年學測 Q1、85年推薦甄選 Q2",
+        "src": "115年學測 Q6、103年學測 Q1、85年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0496",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0331",
@@ -19857,7 +19857,7 @@
        {
         "w": "adopt",
         "zh": "領養",
-        "src": "97年學測 Q3、88年推薦甄選 Q4",
+        "src": "97年學測 Q3、88年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0243",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0079"
@@ -19876,7 +19876,7 @@
        {
         "w": "hesitate",
         "zh": "猶豫",
-        "src": "99年學測 Q5、87年推薦甄選 Q2",
+        "src": "99年學測 Q5、87年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0275",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0062"
@@ -20458,7 +20458,7 @@
        {
         "w": "cut off",
         "zh": "切斷、中斷",
-        "src": "95年學測 Q15、85年推薦甄選 Q15",
+        "src": "95年學測 Q15、85年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0225",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0035"
@@ -20532,7 +20532,7 @@
        {
         "w": "accustomed",
         "zh": "習慣於…的（be accustomed to + N／V-ing）",
-        "src": "98年指考參考試卷（99 課綱適用） Q5、83年推薦甄選 Q2",
+        "src": "98年指考參考試卷（99 課綱適用） Q5、83年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0338",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0002"
@@ -20869,7 +20869,7 @@
        {
         "w": "efficient",
         "zh": "有效率的（energy-efficient 節能的）",
-        "src": "107年學測 Q15、101年學測 Q7、89年聯考 Q13、88年推薦甄選 Q9、88年聯考 Q3",
+        "src": "107年學測 Q15、101年學測 Q7、89年聯考 Q13、88年學測 Q9、88年聯考 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0405",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0307",
@@ -21256,7 +21256,7 @@
        {
         "w": "relief",
         "zh": "鬆一口氣（breathe a sigh of relief）",
-        "src": "101年學測 Q6、88年推薦甄選 Q7",
+        "src": "101年學測 Q6、88年學測 Q7",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0306",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0082"
@@ -21290,7 +21290,7 @@
        {
         "w": "apologize to sb for + N",
         "zh": "為了…向某人道歉",
-        "src": "85年推薦甄選 Q5",
+        "src": "85年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0025"
         ]
@@ -21853,7 +21853,7 @@
        {
         "w": "disturb",
         "zh": "打擾",
-        "src": "112年學測 Q9、83年推薦甄選 Q3",
+        "src": "112年學測 Q9、83年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0469",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0003"
@@ -22123,7 +22123,7 @@
        {
         "w": "variety",
         "zh": "各式各樣（a wide variety of + N）",
-        "src": "111年學測 Q3、86年推薦甄選 Q5",
+        "src": "111年學測 Q3、86年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0453",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0045"
@@ -22299,7 +22299,7 @@
        {
         "w": "accuse",
         "zh": "指責（accuse sb of + N／V-ing）",
-        "src": "88年推薦甄選 Q8",
+        "src": "88年學測 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0083"
         ]
@@ -22377,7 +22377,7 @@
        {
         "w": "apologize to sb for + N",
         "zh": "為了…向某人道歉",
-        "src": "85年推薦甄選 Q5",
+        "src": "85年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0025"
         ]
@@ -22403,7 +22403,7 @@
        {
         "w": "impact",
         "zh": "影響（have an impact on + N）",
-        "src": "115年學測 Q7、85年推薦甄選 Q11",
+        "src": "115年學測 Q7、85年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0497",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0031"
@@ -22417,7 +22417,7 @@
        {
         "w": "communication",
         "zh": "溝通",
-        "src": "94年學測 Q14、85年推薦甄選 Q7",
+        "src": "94年學測 Q14、85年學測 Q7",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0209",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0027"
@@ -22998,7 +22998,7 @@
        {
         "w": "discouraged",
         "zh": "洩氣的、灰心的",
-        "src": "96年學測 Q8、84年推薦甄選 Q15",
+        "src": "96年學測 Q8、84年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0233",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0015"
@@ -23007,7 +23007,7 @@
        {
         "w": "in vain",
         "zh": "白費、徒勞無功",
-        "src": "90年學測 Q14、88年推薦甄選 Q11",
+        "src": "90年學測 Q14、88年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0119",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0086"
@@ -23577,7 +23577,7 @@
        {
         "w": "casual",
         "zh": "輕鬆隨意的",
-        "src": "114年學測 Q6、87年推薦甄選 Q6",
+        "src": "114年學測 Q6、87年學測 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0486",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0066"
@@ -23591,7 +23591,7 @@
        {
         "w": "recall",
         "zh": "回想起",
-        "src": "87年推薦甄選 Q9、83年聯考 Q5",
+        "src": "87年學測 Q9、83年聯考 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0069",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0308"
@@ -23626,7 +23626,7 @@
        {
         "w": "contact",
         "zh": "聯繫（keep in contact with sb 保持聯絡）",
-        "src": "108年學測 Q14、83年推薦甄選 Q5",
+        "src": "108年學測 Q14、83年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0419",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0005"
@@ -24095,7 +24095,7 @@
        {
         "w": "steady",
         "zh": "穩的、不搖晃的",
-        "src": "105年學測 Q11、85年推薦甄選 Q10",
+        "src": "105年學測 Q11、85年學測 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0371",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0030"
@@ -24601,7 +24601,7 @@
        {
         "w": "broaden",
         "zh": "拓展（broaden one's horizons 開拓視野）",
-        "src": "103年學測 Q4、86年推薦甄選 Q8",
+        "src": "103年學測 Q4、86年學測 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0334",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0048"
@@ -24641,7 +24641,7 @@
        {
         "w": "adapt",
         "zh": "適應（adapt to + N）",
-        "src": "104年指考 Q10、88年推薦甄選 Q4、81年聯考 Q8",
+        "src": "104年指考 Q10、88年學測 Q4、81年聯考 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0080",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0079",
@@ -25216,7 +25216,7 @@
        {
         "w": "an intimate friend",
         "zh": "知心好友",
-        "src": "111年學測 Q6、104年學測 Q8、97年學測 Q5、96年指考 Q8、87年推薦甄選 Q6、85年聯考 Q4",
+        "src": "111年學測 Q6、104年學測 Q8、97年學測 Q5、96年指考 Q8、87年學測 Q6、85年聯考 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0456",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0353",
@@ -25308,7 +25308,7 @@
        {
         "w": "have a lot in common",
         "zh": "有很多共同點",
-        "src": "87年推薦甄選 Q11",
+        "src": "87年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0071"
         ]
@@ -25316,7 +25316,7 @@
        {
         "w": "conflict",
         "zh": "衝突、摩擦（resolve a conflict 化解衝突）",
-        "src": "87年推薦甄選 Q3",
+        "src": "87年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0063"
         ]
@@ -25332,7 +25332,7 @@
        {
         "w": "apologize to sb for + N／V-ing",
         "zh": "為某件事向某人道歉",
-        "src": "85年推薦甄選 Q5",
+        "src": "85年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0025"
         ]
@@ -25900,7 +25900,7 @@
        {
         "w": "put sb in a good mood",
         "zh": "讓某人心情變好",
-        "src": "98年學測 Q13、87年推薦甄選 Q8",
+        "src": "98年學測 Q13、87年學測 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0268",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0068"
@@ -25917,7 +25917,7 @@
        {
         "w": "express",
         "zh": "表達（express one's feelings 表達感受）",
-        "src": "87年聯考 Q6、85年推薦甄選 Q9",
+        "src": "87年聯考 Q6、85年學測 Q9",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0269",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0029"
@@ -25965,7 +25965,7 @@
        {
         "w": "universal",
         "zh": "共通的、普遍的（a universal language 共通的語言）",
-        "src": "103年學測 Q13、101年學測 Q9、88年推薦甄選 Q1",
+        "src": "103年學測 Q13、101年學測 Q9、88年學測 Q1",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0343",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0309",
@@ -26444,7 +26444,7 @@
        {
         "w": "be in a bad mood",
         "zh": "心情不好",
-        "src": "98年學測 Q13、87年推薦甄選 Q8",
+        "src": "98年學測 Q13、87年學測 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0268",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0068"
@@ -26470,7 +26470,7 @@
        {
         "w": "discouraged",
         "zh": "洩氣的、灰心的",
-        "src": "96年學測 Q8、84年推薦甄選 Q15",
+        "src": "96年學測 Q8、84年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0233",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0015"
@@ -26565,7 +26565,7 @@
        {
         "w": "gradually",
         "zh": "漸漸地",
-        "src": "101年學測 Q2、100年學測 Q1、93年敏督利颱風受災地區考生補救考試 Q12、87年聯考 Q2、86年推薦甄選 Q16",
+        "src": "101年學測 Q2、100年學測 Q1、93年敏督利颱風受災地區考生補救考試 Q12、87年聯考 Q2、86年學測 Q16",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0302",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0286",
@@ -26772,7 +26772,7 @@
        {
         "w": "depression",
         "zh": "憂鬱、沮喪（也指憂鬱症）",
-        "src": "108年指考 Q7、84年推薦甄選 Q14",
+        "src": "108年指考 Q7、84年學測 Q14",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0037",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0014"
@@ -27167,7 +27167,7 @@
        {
         "w": "relief",
         "zh": "鬆一口氣（breathe a sigh of relief）",
-        "src": "101年學測 Q6、88年推薦甄選 Q7",
+        "src": "101年學測 Q6、88年學測 Q7",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0306",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0082"
@@ -27729,7 +27729,7 @@
        {
         "w": "display + N",
         "zh": "展出、陳列",
-        "src": "103年學測 Q7、100年學測 Q8、90年學測 Q10、84年推薦甄選 Q12、84年聯考 Q6",
+        "src": "103年學測 Q7、100年學測 Q8、90年學測 Q10、84年學測 Q12、84年聯考 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0337",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0293",
@@ -28173,7 +28173,7 @@
        {
         "w": "be responsible for + N／V-ing",
         "zh": "負責…",
-        "src": "85年推薦甄選 Q14",
+        "src": "85年學測 Q14",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0034"
         ]
@@ -28219,7 +28219,7 @@
        {
         "w": "conflict",
         "zh": "衝突、摩擦",
-        "src": "87年推薦甄選 Q3",
+        "src": "87年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0063"
         ]
@@ -28259,7 +28259,7 @@
        {
         "w": "adapt to + N",
         "zh": "適應（環境、做法）",
-        "src": "104年指考 Q10、88年推薦甄選 Q4、81年聯考 Q8",
+        "src": "104年指考 Q10、88年學測 Q4、81年聯考 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0080",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0079",
@@ -28269,7 +28269,7 @@
        {
         "w": "curious",
         "zh": "好奇的（be curious about + N）",
-        "src": "84年推薦甄選 Q11",
+        "src": "84年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0011"
         ]
@@ -28490,7 +28490,7 @@
        {
         "w": "ambitious",
         "zh": "有抱負的、企圖心強的",
-        "src": "95年學測 Q6、93年指考 Q9、86年推薦甄選 Q4",
+        "src": "95年學測 Q6、93年指考 Q9、86年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0216",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0201",
@@ -28826,7 +28826,7 @@
        {
         "w": "deserve",
         "zh": "值得、應得",
-        "src": "95年學測 Q7、93年敏督利颱風受災地區考生補救考試 Q4、88年推薦甄選 Q8、83年推薦甄選 Q3",
+        "src": "95年學測 Q7、93年敏督利颱風受災地區考生補救考試 Q4、88年學測 Q8、83年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0217",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0094",
@@ -29788,7 +29788,7 @@
        {
         "w": "routine",
         "zh": "例行公事、作息（daily routine 每天的作息）",
-        "src": "115年學測 Q1、99年學測 Q8、83年推薦甄選 Q9",
+        "src": "115年學測 Q1、99年學測 Q8、83年學測 Q9",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0491",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0278",
@@ -30980,7 +30980,7 @@
        {
         "w": "be in a bad mood",
         "zh": "心情不好",
-        "src": "98年學測 Q13、87年推薦甄選 Q8",
+        "src": "98年學測 Q13、87年學測 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0268",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0068"
@@ -31484,7 +31484,7 @@
        {
         "w": "cheerful",
         "zh": "開朗的、愉快的",
-        "src": "84年推薦甄選 Q11、83年聯考 Q6",
+        "src": "84年學測 Q11、83年聯考 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0011",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0309"
@@ -31585,7 +31585,7 @@
        {
         "w": "therapy",
         "zh": "治療、療法（physical therapy 復健）",
-        "src": "84年推薦甄選 Q19",
+        "src": "84年學測 Q19",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0019"
         ]
@@ -32082,7 +32082,7 @@
        {
         "w": "represent + N",
         "zh": "代表",
-        "src": "92年指考 Q9、86年推薦甄選 Q17",
+        "src": "92年指考 Q9、86年學測 Q17",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0213",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0057"
@@ -32581,7 +32581,7 @@
        {
         "w": "adapt to + N",
         "zh": "適應（環境、做法）",
-        "src": "104年指考 Q10、88年推薦甄選 Q4、81年聯考 Q8",
+        "src": "104年指考 Q10、88年學測 Q4、81年聯考 Q8",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0080",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0079",
@@ -33153,7 +33153,7 @@
        {
         "w": "discouraged",
         "zh": "洩氣的、灰心的",
-        "src": "96年學測 Q8、84年推薦甄選 Q15",
+        "src": "96年學測 Q8、84年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0233",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0015"
@@ -33162,7 +33162,7 @@
        {
         "w": "be determined to + V",
         "zh": "下定決心要…",
-        "src": "86年推薦甄選 Q4",
+        "src": "86年學測 Q4",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0044"
         ]
@@ -33197,7 +33197,7 @@
        {
         "w": "gradually",
         "zh": "漸漸地",
-        "src": "101年學測 Q2、100年學測 Q1、93年敏督利颱風受災地區考生補救考試 Q12、87年聯考 Q2、86年推薦甄選 Q16",
+        "src": "101年學測 Q2、100年學測 Q1、93年敏督利颱風受災地區考生補救考試 Q12、87年聯考 Q2、86年學測 Q16",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0302",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0286",
@@ -33773,7 +33773,7 @@
        {
         "w": "be covered with",
         "zh": "被……蓋滿",
-        "src": "86年推薦甄選 Q18",
+        "src": "86年學測 Q18",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0058"
         ]
@@ -33796,7 +33796,7 @@
        {
         "w": "in contrast (to / with)",
         "zh": "相比之下；與……形成對比",
-        "src": "89年聯考 Q11、87年推薦甄選 Q11",
+        "src": "89年聯考 Q11、87年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0250",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0071"
@@ -33810,7 +33810,7 @@
        {
         "w": "attract customers",
         "zh": "吸引顧客",
-        "src": "86年推薦甄選 Q19",
+        "src": "86年學測 Q19",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0059"
         ]
@@ -33852,7 +33852,7 @@
        {
         "w": "disturb",
         "zh": "打擾、干擾",
-        "src": "83年推薦甄選 Q3",
+        "src": "83年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0003"
         ]
@@ -34295,7 +34295,7 @@
        {
         "w": "in contrast (to / with)",
         "zh": "相較之下；與……形成對比",
-        "src": "89年聯考 Q11、87年推薦甄選 Q11",
+        "src": "89年聯考 Q11、87年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0250",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0071"
@@ -34364,7 +34364,7 @@
        {
         "w": "efficient",
         "zh": "有效率的",
-        "src": "88年推薦甄選 Q9",
+        "src": "88年學測 Q9",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0084"
         ]
@@ -34921,7 +34921,7 @@
        {
         "w": "talented",
         "zh": "有才華的，例如 a talented artist",
-        "src": "85年推薦甄選 Q14",
+        "src": "85年學測 Q14",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0034"
         ]
@@ -34929,7 +34929,7 @@
        {
         "w": "impressed",
         "zh": "印象深刻的，例如 be impressed by sth",
-        "src": "84年推薦甄選 Q15",
+        "src": "84年學測 Q15",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0015"
         ]
@@ -35207,7 +35207,7 @@
        {
         "w": "in contrast",
         "zh": "相對地、對比之下",
-        "src": "89年聯考 Q11、87年推薦甄選 Q11",
+        "src": "89年聯考 Q11、87年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0250",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0071"
