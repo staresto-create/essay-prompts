@@ -139,6 +139,8 @@ ol.how{padding-left:22px;margin:6px 0}ol.how li{margin:6px 0}
 </div>
 
 <script>
+var REFN={E115_GSAT_REF:'115 學年度起適用學測參考試卷',E111_GSAT_REF:'111 學年度起適用學測參考試卷',E107_GSAT_REF:'107 年起施測學測參考試卷',E99_GSAT_REF99:'99 課綱學測參考試卷（102 年施測）',E95_GSAT_REF95:'95 課綱學測參考試卷（98 年施測）'};
+
 (function(){
 var ITEMS=Object.create(null),ORDER=[];
 var IMGBASE="../images/";
@@ -317,7 +319,7 @@ var CUR=null;
   showManual('正在載入題目…');$('detP').open=false;
   fetch(INDEX+'data/prompts.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
     d.items.forEach(function(x){
-      var title=x.isSelfMade?('本題庫自編 '+String(x.id).replace('SELF','')):(x.year+' '+x.exam);
+      var title=x.isSelfMade?('本題庫自編 '+String(x.id).replace('SELF','')):(REFN[x.id]||(x.year+' '+x.exam));
       var rub=null;(x.sourceLinks||[]).forEach(function(s){if(!rub&&/^https:\/\/www\.ceec\.edu\.tw\/files\//.test(s.url)&&/評分/.test(s.label))rub=s.url});
       ITEMS[x.id]={id:x.id,title:title,prompt:x.prompt,pic:/圖/.test(x.promptFormat||'')||!!x.hasImage,imgs:(x.images||[]).map(function(i){return i.png||i.webp}),rubric:rub,self:!!x.isSelfMade};
       ORDER.push(x.id);

@@ -120,7 +120,7 @@
        {
         "w": "replace",
         "zh": "取代",
-        "src": "109年學測 Q11、102年學測 Q2、98年指考參考試卷（99 課綱適用） Q7、94年學測 Q11",
+        "src": "109年學測 Q11、102年學測 Q2、95 課綱指考參考試卷（98 年施測） Q7、94年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0431",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0317",
@@ -675,7 +675,7 @@
     }
    },
    "readGuide": {
-    "intro": "動筆前先看這一段：這一題要你寫什麼、兩張圖怎麼想。這是 115 學測參考試卷的作文題，題目和圖片與 111 學測那一題完全相同。下面的說明引自大考中心 115 學年度起適用學科能力測驗英文考科參考試卷的〈試題解析〉與〈參考答案及評分原則〉、選才電子報第 330 期，以及 111 學測公布的十篇佳作簡要評分說明，文中的篇數都是依佳作簡評數出來的；句末標「（本題庫建議）」的，是依題目整理的寫法，不是官方說法。",
+    "intro": "動筆前先看這一段：這一題要你寫什麼、兩張圖怎麼想。這是 115 學年度起適用學測參考試卷的作文題，題目和圖片與 111 學測那一題完全相同。下面的說明引自大考中心 115 學年度起適用學科能力測驗英文考科參考試卷的〈試題解析〉與〈參考答案及評分原則〉、選才電子報第 330 期，以及 111 學測公布的十篇佳作簡要評分說明，文中的篇數都是依佳作簡評數出來的；句末標「（本題庫建議）」的，是依題目整理的寫法，不是官方說法。",
     "secs": [
      {
       "h": "兩段各要做什麼",
@@ -849,7 +849,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 124、二級 20、三級 2、四級 3，四級以上 3 個、占 2.0%，分別是 barrier、district、predict，都是四級，沒有五、六級的字。詞彙表沒有收錄、範文照樣使用的有 rider（ride 加 -er，詞彙表只收錄 ride）與 downpour（down 加 pour，意思是傾盆大雨）兩個。這一篇容易拼錯的是 typhoon、theater、government、canceled 這幾個；theater 與 canceled 是美式拼法，不寫 theatre、cancelled。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 124、二級 20、三級 2、四級 3，四級以上 3 個、占 2.0%，分別是 barrier、district、predict，都是四級，沒有五、六級的字。詞彙表沒有收錄、範文照樣使用的有 rider（ride 加 -er，詞彙表只收錄 ride）與 downpour（down 加 pour，意思是傾盆大雨）兩個。這一篇容易拼錯的是 typhoon、theater、government、canceled 這幾個；theater 與 canceled 是美式拼法，不寫 theatre、cancelled。"
      }
     ]
    },
@@ -1111,7 +1111,7 @@
        {
         "w": "be suspended from + N",
         "zh": "被停職、被勒令停學（與「停班停課」不同義）",
-        "src": "98年指考參考試卷（99 課綱適用） Q7、97年指考 Q8、89年學測 Q5",
+        "src": "95 課綱指考參考試卷（98 年施測） Q7、97年指考 Q8、89年學測 Q5",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0339",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0160",
@@ -2279,7 +2279,7 @@
        {
         "w": "expressive",
         "zh": "有表達力的",
-        "src": "108年學測 Q7、104年學測 Q3、98年指考參考試卷（99 課綱適用） Q8、86年學測 Q6",
+        "src": "108年學測 Q7、104年學測 Q3、95 課綱指考參考試卷（98 年施測） Q8、86年學測 Q6",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0412",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0348",
@@ -3197,7 +3197,7 @@
    "promptSummary": "圖表呈現美國某高中學生每日時間分配。要求描述圖中現象，並與台灣高中生情況比較異同，說明理由。",
    "summarySource": "外部模型產出，未經查證，不上站",
    "readGuide": {
-    "intro": "動筆前先看這一段：這一題要你寫什麼、圖表怎麼讀。這是 111 學測參考試卷的作文題，題目要求和圖表的數據與 103 指考那一題相同，大考中心的試題解析也寫明這一題的資料出處是 103 指考。下面的說明引自大考中心 111 學年度起適用學科能力測驗英文考科參考試卷的〈試題解析〉與〈參考答案及評分原則〉，以及 103 指考的閱卷評分原則說明和十四篇佳作簡要評分說明，文中的篇數都是依佳作簡評數出來的；句末標「（本題庫建議）」的，是依題目整理的寫法，不是官方說法。",
+    "intro": "動筆前先看這一段：這一題要你寫什麼、圖表怎麼讀。這是 111 學年度起適用學測參考試卷的作文題，題目要求和圖表的數據與 103 指考那一題相同，大考中心的試題解析也寫明這一題的資料出處是 103 指考。下面的說明引自大考中心 111 學年度起適用學科能力測驗英文考科參考試卷的〈試題解析〉與〈參考答案及評分原則〉，以及 103 指考的閱卷評分原則說明和十四篇佳作簡要評分說明，文中的篇數都是依佳作簡評數出來的；句末標「（本題庫建議）」的，是依題目整理的寫法，不是官方說法。",
     "secs": [
      {
       "h": "兩段各要做什麼",
@@ -3335,7 +3335,7 @@
      },
      {
       "k": "詞彙拼字",
-      "t": "這一項的名稱以閱卷評分原則說明的「詞彙拼字」為準，理由見上面的說明。作文沒有字級上限，重點不在難字而在選字要準：trample 是踩壞植物，wear a path through 是走的人多了把地面磨出一條路，兩個字都不能用 step 代替。這一篇容易拼錯的是 blossom、courtesy、attitude 這幾個。"
+      "t": "這一項的名稱以閱卷評分原則說明的「詞彙拼字」為準，理由見上面的說明。作文沒有詞彙級別上限，重點不在難字而在選字要準：trample 是踩壞植物，wear a path through 是走的人多了把地面磨出一條路，兩個字都不能用 step 代替。這一篇容易拼錯的是 blossom、courtesy、attitude 這幾個。"
      }
     ]
    },
@@ -4245,7 +4245,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 122、二級 18、三級 10、四級 5，四級以上 5 個、占 3.2%，分別是 lecture（lecture、lectures 兩個詞形）、publish、research、translate，都是四級，沒有五、六級的字。詞彙表沒有收錄、範文照樣使用的有 syllabus 與 classroom 兩個，classroom 是複合詞，詞彙表的編輯原則是複合詞儘量不列入。English、Chinese、Sunday 是專有名詞，字首大寫，不列入統計。這一篇容易拼錯的是 syllabus、professor 這兩個，professor 只有一個 f。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 122、二級 18、三級 10、四級 5，四級以上 5 個、占 3.2%，分別是 lecture（lecture、lectures 兩個詞形）、publish、research、translate，都是四級，沒有五、六級的字。詞彙表沒有收錄、範文照樣使用的有 syllabus 與 classroom 兩個，classroom 是複合詞，詞彙表的編輯原則是複合詞儘量不列入。English、Chinese、Sunday 是專有名詞，字首大寫，不列入統計。這一篇容易拼錯的是 syllabus、professor 這兩個，professor 只有一個 f。"
      }
     ]
    },
@@ -5241,7 +5241,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 136、二級 16、三級 6、四級 5、五級 3，四級以上 8 個、占 4.8%，分別是四級的 chemistry、drill、equipment、lab、physical，以及五級的 bully（範文用的是被動的 bullied）、grant（take … for granted）、unlock（unlocked）。詞彙表沒有收錄、範文照樣使用的有 staircase、stairwell、burner、hoop、lunchtime、classroom，其中 classroom 與 lunchtime 是複合詞，詞彙表的編輯原則是複合詞儘量不列入。staircase 與 stairwell 形近而義不同，前者是樓梯本身，後者是樓梯間。這一篇容易拼錯的是 chemistry、equipment、staircase 這幾個。另外校門是 gate、教室門是 door，兩個字不可互換。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 136、二級 16、三級 6、四級 5、五級 3，四級以上 8 個、占 4.8%，分別是四級的 chemistry、drill、equipment、lab、physical，以及五級的 bully（範文用的是被動的 bullied）、grant（take … for granted）、unlock（unlocked）。詞彙表沒有收錄、範文照樣使用的有 staircase、stairwell、burner、hoop、lunchtime、classroom，其中 classroom 與 lunchtime 是複合詞，詞彙表的編輯原則是複合詞儘量不列入。staircase 與 stairwell 形近而義不同，前者是樓梯本身，後者是樓梯間。這一篇容易拼錯的是 chemistry、equipment、staircase 這幾個。另外校門是 gate、教室門是 door，兩個字不可互換。"
      }
     ]
    },
@@ -6152,7 +6152,7 @@
        {
         "w": "equally",
         "zh": "同樣地、平等地",
-        "src": "98年指考參考試卷（99 課綱適用） Q1、97年學測 Q13",
+        "src": "95 課綱指考參考試卷（98 年施測） Q1、97年學測 Q13",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0334",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0253"
@@ -6540,7 +6540,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 121、二級 25、三級 3、四級 5、五級 1，四級以上 6 個、占 3.9%，分別是 percent、issue、disaster、category、entertainment、celebrity。詞彙表沒有收錄的是 influencer。這一年的指標表把大小寫也放在這一項，範文裡的 Americans、Taiwan 都是專有名詞，字首大寫。這一篇容易拼錯的是 entertainment、celebrity、conversation 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 121、二級 25、三級 3、四級 5、五級 1，四級以上 6 個、占 3.9%，分別是 percent、issue、disaster、category、entertainment、celebrity。詞彙表沒有收錄的是 influencer。這一年的指標表把大小寫也放在這一項，範文裡的 Americans、Taiwan 都是專有名詞，字首大寫。這一篇容易拼錯的是 entertainment、celebrity、conversation 這幾個。"
      }
     ]
    },
@@ -7000,7 +7000,7 @@
      },
      {
       "k": "詞彙拼字",
-      "t": "這一項的名字兩份官方說明寫得不一樣——閱卷評分原則說明寫「詞彙拼字」，選才電子報寫「字彙拼字」，指的是同一項。作文沒有字級上限（官方那句「四級以內」講的是同一份試卷中譯英的標的詞彙，不是作文），所以重點不在難字而在選字要準。這一篇容易拼錯的是 impatient、cheerful 這兩個。"
+      "t": "這一項的名字兩份官方說明寫得不一樣——閱卷評分原則說明寫「詞彙拼字」，選才電子報寫「字彙拼字」，指的是同一項。作文沒有詞彙級別上限（官方那句「四級以內」講的是同一份試卷中譯英的標的詞彙，不是作文），所以重點不在難字而在選字要準。這一篇容易拼錯的是 impatient、cheerful 這兩個。"
      }
     ]
    },
@@ -7374,7 +7374,7 @@
      ]
     }
    ],
-   "rubricSource": "107 學測參考試卷沒有公布作文說明；題目與圖片同 103 學測，引用 103 學測閱卷評分原則說明（閱卷召集人張武昌，銘傳大學應用英語學系教授）、選才電子報第 235 期與佳作簡要評分說明",
+   "rubricSource": "107 年起施測學測參考試卷沒有公布作文說明；題目與圖片同 103 學測，引用 103 學測閱卷評分原則說明（閱卷召集人張武昌，銘傳大學應用英語學系教授）、選才電子報第 235 期與佳作簡要評分說明",
    "sourceLinks": [
     {
      "url": "https://www.ceec.edu.tw/files/file_pool/1/0j076572149906768624/103學測記者會說明資料定稿140121.pdf",
@@ -7395,7 +7395,7 @@
    "promptSummary": "四格漫畫描述一位聽音樂的男孩過馬路時沒注意來車，險象環生。要求想像第四格發展，寫出完整故事。",
    "summarySource": "外部模型產出，未經查證，不上站",
    "readGuide": {
-    "intro": "動筆前先看這一段：這一題要你寫什麼、第四幅圖怎麼想。這是 107 學測參考試卷的作文題，題目和三幅連環圖片與 103 學測那一題相同。大考中心對這份參考試卷只公布試卷與參考答案（選擇題與中譯英），沒有另外說明作文，所以下面引自 103 學測同一題的閱卷評分原則說明和十三篇佳作簡要評分說明，文中的篇數都是依佳作簡評數出來的；句末標「（本題庫建議）」的，是依題目整理的寫法，不是官方說法。",
+    "intro": "動筆前先看這一段：這一題要你寫什麼、第四幅圖怎麼想。這是 107 年起施測學測參考試卷的作文題，題目和三幅連環圖片與 103 學測那一題相同。大考中心對這份參考試卷只公布試卷與參考答案（選擇題與中譯英），沒有另外說明作文，所以下面引自 103 學測同一題的閱卷評分原則說明和十三篇佳作簡要評分說明，文中的篇數都是依佳作簡評數出來的；句末標「（本題庫建議）」的，是依題目整理的寫法，不是官方說法。",
     "secs": [
      {
       "h": "這一題要你寫什麼",
@@ -9220,7 +9220,7 @@
        {
         "w": "be accustomed to + N / V-ing",
         "zh": "習慣於…（to 是介系詞，後面不接原形動詞）",
-        "src": "98年指考參考試卷（99 課綱適用） Q5、83年學測 Q2",
+        "src": "95 課綱指考參考試卷（98 年施測） Q5、83年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0338",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0002"
@@ -11829,7 +11829,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 91、二級 8、三級 2、四級 2、五級 1、六級 1，四級以上 4 個、占 3.8%，分別是 percent、volunteer、swap、cram。這一篇容易拼錯的是 religious、volunteer、entrance 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 91、二級 8、三級 2、四級 2、五級 1、六級 1，四級以上 4 個、占 3.8%，分別是 percent、volunteer、swap、cram。這一篇容易拼錯的是 religious、volunteer、entrance 這幾個。"
      },
      {
       "k": "體例",
@@ -12419,7 +12419,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "項目名稱三種寫法的差異見上面的說明，這裡的欄名用「字彙拼字」。作文沒有字級上限，選字準不準比難不難重要：cane 是老人家用的手杖、crutch 是腋下夾的拐杖，第 1 格是 cane、第 3 格是 crutch，兩個不能互換；fold under me 講腳踝一下子翻過去，比 hurt 具體得多；strap 當名詞是吊環、當動詞是纏繃帶，範文兩個意思各用了一次。這一篇容易拼錯的是 considerate（不是 considerable）、awkward 這兩個。"
+      "t": "項目名稱三種寫法的差異見上面的說明，這裡的欄名用「字彙拼字」。作文沒有詞彙級別上限，選字準不準比難不難重要：cane 是老人家用的手杖、crutch 是腋下夾的拐杖，第 1 格是 cane、第 3 格是 crutch，兩個不能互換；fold under me 講腳踝一下子翻過去，比 hurt 具體得多；strap 當名詞是吊環、當動詞是纏繃帶，範文兩個意思各用了一次。這一篇容易拼錯的是 considerate（不是 considerable）、awkward 這兩個。"
      },
      {
       "k": "體例",
@@ -12940,7 +12940,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 142、二級 22、三級 7、四級 1、五級 1、六級 2，四級以上 4 個、占 2.3%，分別是 recipe、tempt、cram、lunar。詞彙表沒有收錄、範文照樣使用的有 cloak、invisibility、invisible、unseen、untouchable，其中 cloak 與 invisibility 是題目自己給的字。這一篇容易拼錯的是 invisibility、untouchable、recipe、hesitate 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 142、二級 22、三級 7、四級 1、五級 1、六級 2，四級以上 4 個、占 2.3%，分別是 recipe、tempt、cram、lunar。詞彙表沒有收錄、範文照樣使用的有 cloak、invisibility、invisible、unseen、untouchable，其中 cloak 與 invisibility 是題目自己給的字。這一篇容易拼錯的是 invisibility、untouchable、recipe、hesitate 這幾個。"
      },
      {
       "k": "體例",
@@ -12976,7 +12976,7 @@
        },
        {
         "k": "字彙拼字",
-        "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 166、二級 16、三級 8、四級 1、五級 1，四級以上 2 個、占 1.0%，分別是 quarrel（爭吵）四級、sneak（偷偷溜進）五級。詞彙表沒有收錄、範文照樣使用的有 cloak、invisibility（題目給的字）與 unrecorded（record 加字首 un- 與字尾 -ed），另有地名 Yangmingshan。這一篇容易拼錯的是 invisibility、quarrel、neighbors 這幾個。"
+        "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 166、二級 16、三級 8、四級 1、五級 1，四級以上 2 個、占 1.0%，分別是 quarrel（爭吵）四級、sneak（偷偷溜進）五級。詞彙表沒有收錄、範文照樣使用的有 cloak、invisibility（題目給的字）與 unrecorded（record 加字首 un- 與字尾 -ed），另有地名 Yangmingshan。這一篇容易拼錯的是 invisibility、quarrel、neighbors 這幾個。"
        },
        {
         "k": "體例",
@@ -13561,7 +13561,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 126、二級 15、三級 4、四級 3，四級以上 3 個、占 2.0%，分別是 hook、lecture、physics。這一篇容易拼錯的是 physics、library、believe 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 126、二級 15、三級 4、四級 3，四級以上 3 個、占 2.0%，分別是 hook、lecture、physics。這一篇容易拼錯的是 physics、library、believe 這幾個。"
      },
      {
       "k": "體例",
@@ -14167,7 +14167,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 129、二級 19、三級 4、四級 2、五級 2，四級以上 4 個、占 2.6%，分別是 equipment、demand、opponent、smash。詞彙表沒有收錄、範文照樣使用的有 racket、shuttlecock 兩個；當「雙打」講的 doubles，是二級字 double 當名詞的用法，Cambridge 字典就把這個意思列在 double 名詞底下。這一篇容易拼錯的是 shuttlecock、opponent、equipment、Olympic 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 129、二級 19、三級 4、四級 2、五級 2，四級以上 4 個、占 2.6%，分別是 equipment、demand、opponent、smash。詞彙表沒有收錄、範文照樣使用的有 racket、shuttlecock 兩個；當「雙打」講的 doubles，是二級字 double 當名詞的用法，Cambridge 字典就把這個意思列在 double 名詞底下。這一篇容易拼錯的是 shuttlecock、opponent、equipment、Olympic 這幾個。"
      },
      {
       "k": "體例",
@@ -14327,7 +14327,7 @@
        {
         "w": "individually",
         "zh": "個別地、以個人身分",
-        "src": "105年學測 Q15、100年指考 Q4、98年學測 Q12、98年指考參考試卷（99 課綱適用） Q3、93年指考 Q10、87年學測 Q4、83年聯考 Q10",
+        "src": "105年學測 Q15、100年指考 Q4、98年學測 Q12、95 課綱指考參考試卷（98 年施測） Q3、93年指考 Q10、87年學測 Q4、83年聯考 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0375",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0126",
@@ -15379,7 +15379,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 136、二級 21、三級 4、四級 2、五級 1、六級 2，四級以上 5 個、占 3.0%，分別是 graduation、diploma、ceremony、solemn、relay。詞彙表沒有收錄、範文照樣使用的是 homeroom。這一篇容易拼錯的是 separate、ceremony、diploma 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 136、二級 21、三級 4、四級 2、五級 1、六級 2，四級以上 5 個、占 3.0%，分別是 graduation、diploma、ceremony、solemn、relay。詞彙表沒有收錄、範文照樣使用的是 homeroom。這一篇容易拼錯的是 separate、ceremony、diploma 這幾個。"
      },
      {
       "k": "體例",
@@ -15992,7 +15992,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "作文沒有字級上限，選字準不準比難不難重要。先看 withdraw：從銀行領錢可以說 withdraw，也可以說 draw（Cambridge 的解釋是 to get money from a bank, account, etc.，例句 I drew some money out of my account），兩種說法都對；不過 draw 另有「畫、拉」這些更常見的意思，學生要記的還是 withdraw money from the bank。範文用的是 the wages he had withdrawn from the bank that morning。其他容易寫偏的是幾個具體的東西：圖上那個是提袋，寫 bag 或 canvas bag，不是 wallet（皮夾）也不是 purse；裡面是千元大鈔，寫 banknotes 或 bills，不要用 money 一個字帶過；男客在售票處發現袋子不見了，範文寫他一個口袋一個口袋拍過去，slap at one pocket after another 比 touch his clothes 具體得多；紙鈔一張一張看過去是 note by note。這一篇容易拼錯的是 temptation。"
+      "t": "作文沒有詞彙級別上限，選字準不準比難不難重要。先看 withdraw：從銀行領錢可以說 withdraw，也可以說 draw（Cambridge 的解釋是 to get money from a bank, account, etc.，例句 I drew some money out of my account），兩種說法都對；不過 draw 另有「畫、拉」這些更常見的意思，學生要記的還是 withdraw money from the bank。範文用的是 the wages he had withdrawn from the bank that morning。其他容易寫偏的是幾個具體的東西：圖上那個是提袋，寫 bag 或 canvas bag，不是 wallet（皮夾）也不是 purse；裡面是千元大鈔，寫 banknotes 或 bills，不要用 money 一個字帶過；男客在售票處發現袋子不見了，範文寫他一個口袋一個口袋拍過去，slap at one pocket after another 比 touch his clothes 具體得多；紙鈔一張一張看過去是 note by note。這一篇容易拼錯的是 temptation。"
      },
      {
       "k": "體例",
@@ -16374,7 +16374,7 @@
      }
     },
     "rubric": {
-     "intro": "99 課綱學測參考試卷的英文作文，大考中心沒有公布評分說明，也沒有公布佳作；同時公布的參考答案只列選擇題與中譯英，所以這一題沒有官方資料可以對照。題目本身的要求是：文長至少 120 個單詞；寫一封信給在當地的朋友（Tom 或 Kelly），第一段敘述自己從新聞報導上得知的災情，第二段表達自己對天災的感受（或分享經驗）並表達慰問之意；信末必須使用 John 或 Susan 署名。\n下面的五項對照，借用這份參考試卷適用的 99 課綱第一年正式施測、也就是 102 學測閱卷評分原則說明所列的評分項目，逐項說明範文怎麼寫；這五項不是參考試卷公布的規定，所以這裡不寫配分。",
+     "intro": "99 課綱學測參考試卷（102 年施測）的英文作文，大考中心沒有公布評分說明，也沒有公布佳作；同時公布的參考答案只列選擇題與中譯英，所以這一題沒有官方資料可以對照。題目本身的要求是：文長至少 120 個單詞；寫一封信給在當地的朋友（Tom 或 Kelly），第一段敘述自己從新聞報導上得知的災情，第二段表達自己對天災的感受（或分享經驗）並表達慰問之意；信末必須使用 John 或 Susan 署名。\n下面的五項對照，借用這份參考試卷適用的 99 課綱第一年正式施測、也就是 102 學測閱卷評分原則說明所列的評分項目，逐項說明範文怎麼寫；這五項不是參考試卷公布的規定，所以這裡不寫配分。",
      "keypoint": "這一題有兩個容易失分的地方。一是名字：收信人只能是 Tom 或 Kelly，署名只能是 John 或 Susan，題目明說不得使用自己真實的中文或英文名字。二是第二段要做兩件事：先表達自己對天災的感受（或分享經驗），再表達慰問之意。只寫感受、忘了慰問，或者只用一句 I am sorry to hear that 帶過，第二段都只完成了一半。"
     },
     "mapping": [
@@ -16960,7 +16960,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "這一項在 99 指考是 4 分，體例另計 2 分；110 指考與 108 學測起體例不再獨立，格式與標點併進文法句構、大小寫併進字彙拼字，現行學測這一項是 5 分。對寫作的意思有兩個。第一，選字要準：loop、lap、leg 中文都能說成「一圈、一段」，三個字都不難，選錯卻扣在「用字精確、得宜」那一格。這篇範文裡凡是歷屆試題中出現過的字，級數都落在 1 到 3 級，沒有 5 級以上。第二，大小寫現在跟拼字同一項：句首、專有名詞、I 忘了大寫，扣的地方跟拼錯字一樣，Imperial Palace、Tokyo 寫完回頭掃一遍。"
+      "t": "這一項在 99 指考是 4 分，體例另計 2 分；110 指考與 108 學測起體例不再獨立，格式與標點併進文法句構、大小寫併進字彙拼字，現行學測這一項是 5 分。對寫作的意思有兩個。第一，選字要準：loop、lap、leg 中文都能說成「一圈、一段」，三個字都不難，選錯卻扣在「用字精確、得宜」那一格。這篇範文裡凡是歷屆試題中出現過的字，級別都落在 1 到 3 級，沒有 5 級以上。第二，大小寫現在跟拼字同一項：句首、專有名詞、I 忘了大寫，扣的地方跟拼錯字一樣，Imperial Palace、Tokyo 寫完回頭掃一遍。"
      },
      {
       "k": "體例",
@@ -17970,7 +17970,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇對過大考中心《高中英文參考詞彙表》：可查詞形 99 個，一級 81、二級 12、三級 4、四級 2，四級以上 2 個、占 2.0%，是 grateful（感激的）與 exhausting（讓人筋疲力盡的）。詞彙表沒有收錄的是 roller coaster（雲霄飛車）；115 學年度學測參考試卷篇章結構那一篇（Designing a Roller Coaster）整篇講的就是它。這一篇容易拼錯的是 grateful、exhausting、whisper 這幾個。"
+      "t": "全篇對過大考中心《高中英文參考詞彙表》：可查詞形 99 個，一級 81、二級 12、三級 4、四級 2，四級以上 2 個、占 2.0%，是 grateful（感激的）與 exhausting（讓人筋疲力盡的）。詞彙表沒有收錄的是 roller coaster（雲霄飛車）；115 學年度起適用學測參考試卷篇章結構那一篇（Designing a Roller Coaster）整篇講的就是它。這一篇容易拼錯的是 grateful、exhausting、whisper 這幾個。"
      },
      {
       "k": "體例",
@@ -18544,7 +18544,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 134、二級 20、三級 5、五級 3，四級以上 3 個、占 1.9%，是 batch（一批）、nowhere、venue（場館），都是五級。restock（補貨）詞彙表沒有收錄，本字 stock 是五級。meet-and-greet（見面會）與 light stick（應援棒）詞彙表也沒有收錄這兩個組合，組成的字都在一、二級，範文照樣使用，因為講見面會和應援棒，英文就是這樣說。MRT 是台灣的捷運。這一篇容易拼錯的是 carelessness、afterward、restroom 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 134、二級 20、三級 5、五級 3，四級以上 3 個、占 1.9%，是 batch（一批）、nowhere、venue（場館），都是五級。restock（補貨）詞彙表沒有收錄，本字 stock 是五級。meet-and-greet（見面會）與 light stick（應援棒）詞彙表也沒有收錄這兩個組合，組成的字都在一、二級，範文照樣使用，因為講見面會和應援棒，英文就是這樣說。MRT 是台灣的捷運。這一篇容易拼錯的是 carelessness、afterward、restroom 這幾個。"
      },
      {
       "k": "體例",
@@ -18651,7 +18651,7 @@
        {
         "w": "replace",
         "zh": "換一個新的、取代",
-        "src": "109年學測 Q11、102年學測 Q2、98年指考參考試卷（99 課綱適用） Q7、94年學測 Q11",
+        "src": "109年學測 Q11、102年學測 Q2、95 課綱指考參考試卷（98 年施測） Q7、94年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0431",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0317",
@@ -19790,7 +19790,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 130、二級 19、三級 4、四級 4、六級 3，四級以上 7 個、占 160 個詞形的 4.4%，是 stray、strays（流浪的；流浪動物）與 jingle（叮噹聲），都是六級，以及 broom（掃把）、frown（皺眉）、paw（腳掌）、shelter（收容所），都是四級。詞彙表沒有收錄的有四個：kitten（小貓）、crouch（蹲下）、pounce（撲上去）、cuddle（摟著、抱抱），範文照樣使用，因為講小貓和貓的動作，英文就是這樣說：crouch down 就是第一張圖裡蹲下去的姿勢，pounce on 是貓往前一撲、抓住東西。clean up after（替……收拾弄髒的地方）講寵物時很常用。這一篇容易拼錯的是 kitten、crouched、excitement 這幾個，kitten 中間是兩個 t。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 130、二級 19、三級 4、四級 4、六級 3，四級以上 7 個、占 160 個詞形的 4.4%，是 stray、strays（流浪的；流浪動物）與 jingle（叮噹聲），都是六級，以及 broom（掃把）、frown（皺眉）、paw（腳掌）、shelter（收容所），都是四級。詞彙表沒有收錄的有四個：kitten（小貓）、crouch（蹲下）、pounce（撲上去）、cuddle（摟著、抱抱），範文照樣使用，因為講小貓和貓的動作，英文就是這樣說：crouch down 就是第一張圖裡蹲下去的姿勢，pounce on 是貓往前一撲、抓住東西。clean up after（替……收拾弄髒的地方）講寵物時很常用。這一篇容易拼錯的是 kitten、crouched、excitement 這幾個，kitten 中間是兩個 t。"
      },
      {
       "k": "體例",
@@ -20420,7 +20420,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 130、二級 13、三級 9、四級 3、五級 1，四級以上 4 個、占 156 個詞形的 2.6%，是 battery（電池）、luxury（奢侈品）、overnight（一夜之間），都是四級，以及 take … for granted（視為理所當然）裡的 grant，五級。詞彙表沒有收錄的有：incubator（保溫箱）、projector（投影機）、honk（按喇叭）、heatstroke（中暑）、air conditioner（冷氣機），範文照樣使用，因為這幾樣東西英文就是這樣說。necessity（必需品）三級，常與 luxury 成對出現。片語：take … for granted（視為理所當然）、make up for（彌補）、on their own（靠自己）、suffer from（受……之苦）、come to a stop（停下來）。這一篇容易拼錯的是 electricity、necessity、refrigerator 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 130、二級 13、三級 9、四級 3、五級 1，四級以上 4 個、占 156 個詞形的 2.6%，是 battery（電池）、luxury（奢侈品）、overnight（一夜之間），都是四級，以及 take … for granted（視為理所當然）裡的 grant，五級。詞彙表沒有收錄的有：incubator（保溫箱）、projector（投影機）、honk（按喇叭）、heatstroke（中暑）、air conditioner（冷氣機），範文照樣使用，因為這幾樣東西英文就是這樣說。necessity（必需品）三級，常與 luxury 成對出現。片語：take … for granted（視為理所當然）、make up for（彌補）、on their own（靠自己）、suffer from（受……之苦）、come to a stop（停下來）。這一篇容易拼錯的是 electricity、necessity、refrigerator 這幾個。"
      },
      {
       "k": "體例",
@@ -20532,7 +20532,7 @@
        {
         "w": "accustomed",
         "zh": "習慣於…的（be accustomed to + N／V-ing）",
-        "src": "98年指考參考試卷（99 課綱適用） Q5、83年學測 Q2",
+        "src": "95 課綱指考參考試卷（98 年施測） Q5、83年學測 Q2",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0338",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0002"
@@ -21130,7 +21130,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 133、二級 16、三級 11、四級 2、五級 1、六級 4，四級以上 7 個、占 167 個詞形的 4.2%，是 anniversary（紀念日）、costume（戲服、裝扮），都是四級；smashed（摔碎，原形 smash）是五級；gorilla、gorillas（大猩猩，題目已經給了）、underneath（在……底下）、wagging（搖〔尾巴〕，原形 wag），都是六級。grin from ear to ear 是「咧著嘴笑得很開心」，false alarm 是「虛驚一場」，都是英文講這兩件事的固定說法。這一篇容易拼錯的是 refrigerator、anniversary、grinning、wagging 這幾個，grinning 與 wagging 要重複字尾的 n、g 再加 -ing。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 133、二級 16、三級 11、四級 2、五級 1、六級 4，四級以上 7 個、占 167 個詞形的 4.2%，是 anniversary（紀念日）、costume（戲服、裝扮），都是四級；smashed（摔碎，原形 smash）是五級；gorilla、gorillas（大猩猩，題目已經給了）、underneath（在……底下）、wagging（搖〔尾巴〕，原形 wag），都是六級。grin from ear to ear 是「咧著嘴笑得很開心」，false alarm 是「虛驚一場」，都是英文講這兩件事的固定說法。這一篇容易拼錯的是 refrigerator、anniversary、grinning、wagging 這幾個，grinning 與 wagging 要重複字尾的 n、g 再加 -ing。"
      },
      {
       "k": "體例",
@@ -21227,7 +21227,7 @@
        {
         "w": "disguise",
         "zh": "喬裝（disguise oneself as + N）",
-        "src": "106年學測 Q13、101年指考 Q2、98年指考參考試卷（99 課綱適用） Q4、94年學測 Q3",
+        "src": "106年學測 Q13、101年指考 Q2、95 課綱指考參考試卷（98 年施測） Q4、94年學測 Q3",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0388",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0114",
@@ -21742,7 +21742,7 @@
      }
     },
     "rubric": {
-     "intro": "95 課綱學測參考試卷的英文作文，大考中心沒有公布評分說明，也沒有公布佳作；同時公布的參考答案只列選擇題，所以這一題沒有官方資料可以對照。題目本身的要求是：文長約 100 至 120 個單詞；以四張圖畫內容為藍本，依序寫一篇文章，描述兩個學生在圖書館的尷尬經驗；故事內容務必涵蓋四張圖意，力求情節完整、前後發展合理。\n下面的五項對照，借用這份參考試卷適用的 95 課綱第一年正式施測、也就是 98 學測評分標準說明所列的評分項目，逐項說明範文怎麼寫；這五項不是參考試卷公布的規定，所以這裡不寫配分。",
+     "intro": "95 課綱學測參考試卷（98 年施測）的英文作文，大考中心沒有公布評分說明，也沒有公布佳作；同時公布的參考答案只列選擇題，所以這一題沒有官方資料可以對照。題目本身的要求是：文長約 100 至 120 個單詞；以四張圖畫內容為藍本，依序寫一篇文章，描述兩個學生在圖書館的尷尬經驗；故事內容務必涵蓋四張圖意，力求情節完整、前後發展合理。\n下面的五項對照，借用這份參考試卷適用的 95 課綱第一年正式施測、也就是 98 學測評分標準說明所列的評分項目，逐項說明範文怎麼寫；這五項不是參考試卷公布的規定，所以這裡不寫配分。",
      "keypoint": "這一題有兩個容易失分的地方。一是順序：題目寫明要「依序」寫，四張圖一張都不能少。這一點和 96 學測不同，那一年的官方說明允許考生自己排四張圖的順序。第三張旁邊的同學皺眉瞪人，正是第四張管理員出面的原因，跳過第三張，故事就接不起來。二是題目點明要寫「尷尬經驗」，所以兩個人自己要覺得難為情；只寫事情的經過，不寫他們的反應，就少了題目要的那一層。篇幅只有一百多個單詞，這兩件事比堆砌細節重要。"
     },
     "mapping": [
@@ -22271,7 +22271,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 137、二級 27、三級 5、四級 6，四級以上 6 個、占 175 個詞形的 3.4%，是 accused（指責，原形 accuse）、earphones（耳機）、evidence（證據）、impact（影響）、misunderstanding 與 misunderstood（誤會，原形 misunderstand），都是四級。詞彙表沒有收錄的有 sulk（賭氣、悶悶不樂）。片語：jump to conclusions（妄下結論）、cut … off（打斷某人說話）、clear up（解開〔誤會〕）、on purpose（故意）、school night（隔天要上學的晚上）、problem by problem（一題一題地）。這一篇容易拼錯的是 completely、misunderstood、apologized 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 137、二級 27、三級 5、四級 6，四級以上 6 個、占 175 個詞形的 3.4%，是 accused（指責，原形 accuse）、earphones（耳機）、evidence（證據）、impact（影響）、misunderstanding 與 misunderstood（誤會，原形 misunderstand），都是四級。詞彙表沒有收錄的有 sulk（賭氣、悶悶不樂）。片語：jump to conclusions（妄下結論）、cut … off（打斷某人說話）、clear up（解開〔誤會〕）、on purpose（故意）、school night（隔天要上學的晚上）、problem by problem（一題一題地）。這一篇容易拼錯的是 completely、misunderstood、apologized 這幾個。"
      },
      {
       "k": "體例",
@@ -22919,7 +22919,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 137、二級 10、三級 4、四級 4、五級 1、六級 3，四級以上 8 個、占 159 個詞形的 5.0%，是 disappointing（令人失望的，原形 disappoint）、embarrassment（難為情，原形 embarrass）、flushed（臉紅，原形 flush）、grammar（文法，第二張圖的黑板上已經寫了），都是四級；blushed（臉紅，原形 blush）為五級；eyelids（眼皮，原形 eyelid）、lullaby（搖籃曲）、snoring（打呼，原形 snore），都是六級。\nflush 和 blush 都是臉紅，用法有分工：flush 的主詞可以是人或臉，原因可以是生氣、難為情或太熱，所以老師那一句寫 his face flushed with anger；blush 只用在難為情或羞愧，主詞通常是人，所以主角那一句寫 I blushed with embarrassment，不寫 his face blushed with anger。這兩個字都考過：blush 是 111 學測字彙題的答案，flush 是 114 學測綜合測驗的選項。\n片語：stay up（熬夜）、fall asleep（睡著）、sound asleep（睡得很熟）、take a deep breath（深吸一口氣）、sit up straight（坐直）、take notes（做筆記）、school night（隔天要上學的晚上）、try one's best（盡力）。這一篇容易拼錯的是 grammar、embarrassment、disappointing、snoring 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 137、二級 10、三級 4、四級 4、五級 1、六級 3，四級以上 8 個、占 159 個詞形的 5.0%，是 disappointing（令人失望的，原形 disappoint）、embarrassment（難為情，原形 embarrass）、flushed（臉紅，原形 flush）、grammar（文法，第二張圖的黑板上已經寫了），都是四級；blushed（臉紅，原形 blush）為五級；eyelids（眼皮，原形 eyelid）、lullaby（搖籃曲）、snoring（打呼，原形 snore），都是六級。\nflush 和 blush 都是臉紅，用法有分工：flush 的主詞可以是人或臉，原因可以是生氣、難為情或太熱，所以老師那一句寫 his face flushed with anger；blush 只用在難為情或羞愧，主詞通常是人，所以主角那一句寫 I blushed with embarrassment，不寫 his face blushed with anger。這兩個字都考過：blush 是 111 學測字彙題的答案，flush 是 114 學測綜合測驗的選項。\n片語：stay up（熬夜）、fall asleep（睡著）、sound asleep（睡得很熟）、take a deep breath（深吸一口氣）、sit up straight（坐直）、take notes（做筆記）、school night（隔天要上學的晚上）、try one's best（盡力）。這一篇容易拼錯的是 grammar、embarrassment、disappointing、snoring 這幾個。"
      },
      {
       "k": "體例",
@@ -23469,7 +23469,7 @@
      },
      {
       "k": "用字拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 128、二級 18、三級 5、四級 1、六級 2，四級以上 3 個、占 154 個詞形的 1.9%，是 reunion（團聚、同學會）四級，cram（填塞）與 organizer（主辦人）六級；organizer 的動詞 organize 是三級。cram school 是美國人說「補習班」的通行說法。詞彙表沒有收錄的有：homeroom（homeroom teacher 即導師）、all-you-can-eat（吃到飽）。片語：go our separate ways（各奔東西）、take turns + V-ing（輪流做）、be accepted into（錄取）、do one's military service（服兵役）、fit one's budget（在預算之內）、stand by（在身邊支持）、how far we have come（一路走了多遠）。matter 在這裡當動詞，意思是「重要」。這一篇容易拼錯的是 reunion、restaurant、separate、military、organizer。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 128、二級 18、三級 5、四級 1、六級 2，四級以上 3 個、占 154 個詞形的 1.9%，是 reunion（團聚、同學會）四級，cram（填塞）與 organizer（主辦人）六級；organizer 的動詞 organize 是三級。cram school 是美國人說「補習班」的通行說法。詞彙表沒有收錄的有：homeroom（homeroom teacher 即導師）、all-you-can-eat（吃到飽）。片語：go our separate ways（各奔東西）、take turns + V-ing（輪流做）、be accepted into（錄取）、do one's military service（服兵役）、fit one's budget（在預算之內）、stand by（在身邊支持）、how far we have come（一路走了多遠）。matter 在這裡當動詞，意思是「重要」。這一篇容易拼錯的是 reunion、restaurant、separate、military、organizer。"
      },
      {
       "k": "標點大小寫",
@@ -24043,7 +24043,7 @@
      },
      {
       "k": "字彙、拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 135、二級 10、三級 6、四級 1、六級 2，四級以上 3 個，占 154 個詞形的 1.9%，是 banquet（宴會；wedding banquet 即喜宴）與 hail（招手叫車）六級，以及 fortunately（幸好）的 fortunate 四級。三級的有 breath、downtown、drunk、flash、remind、steady。詞彙表沒有收錄的有 checkpoint（檢查站、臨檢點）與 ID（ID card 即身分證）。片語：drunk driving（酒駕）、breath test（酒測）、hail a taxi（攔計程車；hail 是出聲或招手引人注意，常與 taxi、cab 搭配）、mistake A for B（把 A 誤認為 B）、walk in a straight line（走直線）、fall fast asleep（沉沉睡去）、have no idea（完全不知道）、make sure（確定）。這一篇容易拼錯的是 banquet、restaurant、fortunately、officer、steadily。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 135、二級 10、三級 6、四級 1、六級 2，四級以上 3 個，占 154 個詞形的 1.9%，是 banquet（宴會；wedding banquet 即喜宴）與 hail（招手叫車）六級，以及 fortunately（幸好）的 fortunate 四級。三級的有 breath、downtown、drunk、flash、remind、steady。詞彙表沒有收錄的有 checkpoint（檢查站、臨檢點）與 ID（ID card 即身分證）。片語：drunk driving（酒駕）、breath test（酒測）、hail a taxi（攔計程車；hail 是出聲或招手引人注意，常與 taxi、cab 搭配）、mistake A for B（把 A 誤認為 B）、walk in a straight line（走直線）、fall fast asleep（沉沉睡去）、have no idea（完全不知道）、make sure（確定）。這一篇容易拼錯的是 banquet、restaurant、fortunately、officer、steadily。"
      },
      {
       "k": "體例",
@@ -24582,7 +24582,7 @@
      },
      {
       "k": "字彙、拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 150、二級 18、三級 6、四級 4、六級 1，四級以上 5 個，占 179 個詞形的 2.8%，是 broaden（使變寬；broaden one's horizons 即開闊眼界）六級，以及 fort（堡壘）、horizon（眼界）、memorize（背誦）、timetable（時刻表）四級。三級的有 brick、chat、hometown、kilometer、tower、traveler。詞彙表沒有收錄的有 guesthouse（民宿）。片語：see with one's own eyes（親眼看見）、depend on oneself（靠自己）、make a decision（做決定）、broaden one's horizons（開闊眼界）、see … in a new light（用新的眼光看待）、make sense（說得通、看懂）、go as planned（照計畫進行）、ask someone for help（向某人求助）、make it to + 地點（及時趕到）。142 期特優樣例的評語指出 broaden my mind 應為 broaden my horizons；其實兩種說法都有，字典也收錄 Travel broadens the mind（旅行能增廣見聞）這句話，只是受詞不能混用：broaden the mind 的 mind 用單數，broaden one's horizons 的 horizons 固定用複數。這一篇容易拼錯的是 memorize、horizons、timetable、kilometers、decisions。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 150、二級 18、三級 6、四級 4、六級 1，四級以上 5 個，占 179 個詞形的 2.8%，是 broaden（使變寬；broaden one's horizons 即開闊眼界）六級，以及 fort（堡壘）、horizon（眼界）、memorize（背誦）、timetable（時刻表）四級。三級的有 brick、chat、hometown、kilometer、tower、traveler。詞彙表沒有收錄的有 guesthouse（民宿）。片語：see with one's own eyes（親眼看見）、depend on oneself（靠自己）、make a decision（做決定）、broaden one's horizons（開闊眼界）、see … in a new light（用新的眼光看待）、make sense（說得通、看懂）、go as planned（照計畫進行）、ask someone for help（向某人求助）、make it to + 地點（及時趕到）。142 期特優樣例的評語指出 broaden my mind 應為 broaden my horizons；其實兩種說法都有，字典也收錄 Travel broadens the mind（旅行能增廣見聞）這句話，只是受詞不能混用：broaden the mind 的 mind 用單數，broaden one's horizons 的 horizons 固定用複數。這一篇容易拼錯的是 memorize、horizons、timetable、kilometers、decisions。"
      },
      {
       "k": "體例",
@@ -25544,7 +25544,7 @@
        {
         "w": "sociable",
         "zh": "喜歡和人來往的、好交際的",
-        "src": "108年學測 Q7、99年指考 Q1、98年指考參考試卷（99 課綱適用） Q6、97年學測 Q10",
+        "src": "108年學測 Q7、99年指考 Q1、95 課綱指考參考試卷（98 年施測） Q6、97年學測 Q10",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0412",
          "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0133",
@@ -25797,7 +25797,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 138、二級 18、三級 3、四級 4，四級以上 4 個，占 163 個詞形的 2.5%，是 chorus（合唱）、competition（比賽）、earphones（耳機，原形 earphone）、graduation（畢業），都是四級。三級的有 concert、faded（原形 fade）、mess。\n片語：bring people together（把人凝聚在一起）、on one's own（自己一個人）、have little in common（沒什麼共同點）、calm someone down（讓某人冷靜下來）、wake someone up（叫醒某人）、keep … alive（讓……保持鮮活）、take someone back（讓人回想起過去）、make jokes（開玩笑）、put on earphones（戴上耳機）、win first place（拿第一名）、right away（馬上）。這一篇容易拼錯的是 competition、graduation、chorus、thousands、earphones 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 138、二級 18、三級 3、四級 4，四級以上 4 個，占 163 個詞形的 2.5%，是 chorus（合唱）、competition（比賽）、earphones（耳機，原形 earphone）、graduation（畢業），都是四級。三級的有 concert、faded（原形 fade）、mess。\n片語：bring people together（把人凝聚在一起）、on one's own（自己一個人）、have little in common（沒什麼共同點）、calm someone down（讓某人冷靜下來）、wake someone up（叫醒某人）、keep … alive（讓……保持鮮活）、take someone back（讓人回想起過去）、make jokes（開玩笑）、put on earphones（戴上耳機）、win first place（拿第一名）、right away（馬上）。這一篇容易拼錯的是 competition、graduation、chorus、thousands、earphones 這幾個。"
      },
      {
       "k": "體例",
@@ -27025,7 +27025,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 73、二級 15、三級 2、四級 1、六級 1，四級以上 2 個，占 92 個詞形的 2.2%，是 formula（公式，四級）與 cramming（原形 cram，臨時抱佛腳，六級）。三級的有 panic、remind。midterm（段考）詞彙表未收錄；stressful 由二級的 stress 加上 -ful；unforgettable 是題目給的字。\n模擬考在美式英文常說 practice exam 或 practice test；也有人說 mock exam，那是英式的說法，本題庫的英文一律用美式。\n片語：exams of all kinds（各種考試）、prepare for（為……做準備）、instead of（而不是）、calm someone down（讓某人冷靜下來）、by then（到了那時候）、remind oneself（提醒自己）、get an 85（考 85 分）。這一篇容易拼錯的是 necessary、quizzes、unforgettable、earthquake、formula 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 73、二級 15、三級 2、四級 1、六級 1，四級以上 2 個，占 92 個詞形的 2.2%，是 formula（公式，四級）與 cramming（原形 cram，臨時抱佛腳，六級）。三級的有 panic、remind。midterm（段考）詞彙表未收錄；stressful 由二級的 stress 加上 -ful；unforgettable 是題目給的字。\n模擬考在美式英文常說 practice exam 或 practice test；也有人說 mock exam，那是英式的說法，本題庫的英文一律用美式。\n片語：exams of all kinds（各種考試）、prepare for（為……做準備）、instead of（而不是）、calm someone down（讓某人冷靜下來）、by then（到了那時候）、remind oneself（提醒自己）、get an 85（考 85 分）。這一篇容易拼錯的是 necessary、quizzes、unforgettable、earthquake、formula 這幾個。"
      },
      {
       "k": "體例",
@@ -27601,7 +27601,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 131、二級 16、三級 5、四級 3、五級 1，四級以上 4 個，占 156 個詞形的 2.6%，是 construction（工程；construction crane 是工地吊車）、frame（框）、glimpse（一瞥）三個四級字，以及五級的 rattles（喀啦作響，原形 rattle）。三級的有 crane、neighborhood、precious、signal、somehow。\n片語：no amount of（再多的……也不）、a stretch of（一段）、turn orange／turn dark（變成橘色／變暗）、used to（過去常常）、put down（放下）、take a break（休息一下）、catch a glimpse of（瞥見）、at the foot of（在……山腳下）、look out at（往外看著）、stop … from V-ing（阻止……做……）、keep a record of（把……記錄下來）。這一篇容易拼錯的是 precious、neighborhood、construction、glimpse、realized 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 131、二級 16、三級 5、四級 3、五級 1，四級以上 4 個，占 156 個詞形的 2.6%，是 construction（工程；construction crane 是工地吊車）、frame（框）、glimpse（一瞥）三個四級字，以及五級的 rattles（喀啦作響，原形 rattle）。三級的有 crane、neighborhood、precious、signal、somehow。\n片語：no amount of（再多的……也不）、a stretch of（一段）、turn orange／turn dark（變成橘色／變暗）、used to（過去常常）、put down（放下）、take a break（休息一下）、catch a glimpse of（瞥見）、at the foot of（在……山腳下）、look out at（往外看著）、stop … from V-ing（阻止……做……）、keep a record of（把……記錄下來）。這一篇容易拼錯的是 precious、neighborhood、construction、glimpse、realized 這幾個。"
      },
      {
       "k": "體例",
@@ -27746,7 +27746,7 @@
        {
         "w": "replace",
         "zh": "取代",
-        "src": "109年學測 Q11、102年學測 Q2、98年指考參考試卷（99 課綱適用） Q7、94年學測 Q11",
+        "src": "109年學測 Q11、102年學測 Q2、95 課綱指考參考試卷（98 年施測） Q7、94年學測 Q11",
         "srcUrl": [
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0431",
          "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0317",
@@ -28708,7 +28708,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 83、二級 4、三級 3、四級 1、六級 1，四級以上 2 個，占 92 個詞形的 2.2%，是 volunteered（原形 volunteer，當志工，四級）與 lottery（樂透，六級，題目給的字）。二級的有 discover、offer、organization、result；三級的有 junior、remote、suffer。\nmath 是美式的寫法，英式寫 maths；體育課在美式英文常寫 PE，也說 phys ed，Merriam-Webster 把 PE 列為 physical education 的縮寫。本題庫的英文一律用美式。\n片語：as a result（因此）、get a chance to（有機會……）、find out（發現）、be good at（擅長）、not only … but also（不只……還有……）、pick up（拿起）、put … down（放下）。這一篇容易拼錯的是 lottery、organization、volunteered、science 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 83、二級 4、三級 3、四級 1、六級 1，四級以上 2 個，占 92 個詞形的 2.2%，是 volunteered（原形 volunteer，當志工，四級）與 lottery（樂透，六級，題目給的字）。二級的有 discover、offer、organization、result；三級的有 junior、remote、suffer。\nmath 是美式的寫法，英式寫 maths；體育課在美式英文常寫 PE，也說 phys ed，Merriam-Webster 把 PE 列為 physical education 的縮寫。本題庫的英文一律用美式。\n片語：as a result（因此）、get a chance to（有機會……）、find out（發現）、be good at（擅長）、not only … but also（不只……還有……）、pick up（拿起）、put … down（放下）。這一篇容易拼錯的是 lottery、organization、volunteered、science 這幾個。"
      },
      {
       "k": "體例",
@@ -29187,7 +29187,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 129、二級 18、三級 4、四級 2、五級 1、六級 1，四級以上 4 個，占 155 個詞形的 2.6%，是 embarrassment（尷尬）、flushed（臉變紅，原形 flush）兩個四級字，五級的 script（劇本），以及六級的 slang（俚語）。三級的有 awkward、gas、senior、stomach；二級的有 dialogue、stomachache、expression、silent、seldom、whenever 等。\n片語：come from（從……來）、in the middle of（在……的中間）、sit in the back row（坐在最後一排）、read one's line from the script（照著劇本唸台詞）、raise one's hand（舉手）、pass gas（放屁）、at once（立刻）、burst out laughing（突然大笑起來）、flush with embarrassment（尷尬得臉紅）、instead of（沒有……反而）、calm down（平靜下來）、look at each other（互相看一眼）、try not to（盡量不）、turn A into B（把 A 變成 B）。cut the cheese 也是放屁的意思，但是美式俚語，而且不太禮貌，只在口語裡用；寫作文要用 pass gas。這一篇容易拼錯的是 stomachache、dialogue、embarrassment、awkward、whenever 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 129、二級 18、三級 4、四級 2、五級 1、六級 1，四級以上 4 個，占 155 個詞形的 2.6%，是 embarrassment（尷尬）、flushed（臉變紅，原形 flush）兩個四級字，五級的 script（劇本），以及六級的 slang（俚語）。三級的有 awkward、gas、senior、stomach；二級的有 dialogue、stomachache、expression、silent、seldom、whenever 等。\n片語：come from（從……來）、in the middle of（在……的中間）、sit in the back row（坐在最後一排）、read one's line from the script（照著劇本唸台詞）、raise one's hand（舉手）、pass gas（放屁）、at once（立刻）、burst out laughing（突然大笑起來）、flush with embarrassment（尷尬得臉紅）、instead of（沒有……反而）、calm down（平靜下來）、look at each other（互相看一眼）、try not to（盡量不）、turn A into B（把 A 變成 B）。cut the cheese 也是放屁的意思，但是美式俚語，而且不太禮貌，只在口語裡用；寫作文要用 pass gas。這一篇容易拼錯的是 stomachache、dialogue、embarrassment、awkward、whenever 這幾個。"
      },
      {
       "k": "體例",
@@ -29756,7 +29756,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 132、二級 20、三級 4、四級 2、六級 2，四級以上 4 個，占 160 個詞形的 2.5%，是 greasy（油膩的）、scolding（責罵，原形 scold）兩個四級字，以及六級的 cram（cram school 是補習班）、carton（紙盒；a carton of milk 是一盒牛奶）。三級的有 bubble、chips、junior、routine。\n片語：gain weight（變胖）、daily routine（每天的作息）、get up（起床）、cram school（補習班）、a long, narrow table（長條桌）、pick up（順路買）、bubble tea（珍珠奶茶）、get home（到家）、go on a diet（節食）、a carton of（一盒）、ride a YouBike（騎 YouBike 微笑單車）、instead of（沒有……反而）、choose A over B（選 A 而不選 B）、go to bed（上床睡覺）、on one's own（單獨）、keep … up（持續下去）。desk 通常指一個人用的書桌；補習班教室裡好幾個人並排坐的長條桌，英文說 long table 或 long, narrow table 就清楚了。這一篇容易拼錯的是 kilograms、routine、breakfast、sandwich、unsweetened 這幾個。"
+      "t": "全篇實詞逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 132、二級 20、三級 4、四級 2、六級 2，四級以上 4 個，占 160 個詞形的 2.5%，是 greasy（油膩的）、scolding（責罵，原形 scold）兩個四級字，以及六級的 cram（cram school 是補習班）、carton（紙盒；a carton of milk 是一盒牛奶）。三級的有 bubble、chips、junior、routine。\n片語：gain weight（變胖）、daily routine（每天的作息）、get up（起床）、cram school（補習班）、a long, narrow table（長條桌）、pick up（順路買）、bubble tea（珍珠奶茶）、get home（到家）、go on a diet（節食）、a carton of（一盒）、ride a YouBike（騎 YouBike 微笑單車）、instead of（沒有……反而）、choose A over B（選 A 而不選 B）、go to bed（上床睡覺）、on one's own（單獨）、keep … up（持續下去）。desk 通常指一個人用的書桌；補習班教室裡好幾個人並排坐的長條桌，英文說 long table 或 long, narrow table 就清楚了。這一篇容易拼錯的是 kilograms、routine、breakfast、sandwich、unsweetened 這幾個。"
      },
      {
       "k": "體例",
@@ -30278,7 +30278,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 121、二級 17、三級 3、四級 4、五級 1、六級 5，四級以上 10 個，占 151 個詞形的 6.6%。四級是 aggressive（積極強勢的）、boast（誇口）、diploma（畢業證書）、volunteer（自願）；五級是 commission（佣金）；六級是 escort（陪同）、lucrative（賺錢的）、mute（設成靜音）、outgoing（外向的）、supplement（補充品；health supplements 是保健食品）。其中 aggressive、diploma、escort、lucrative、outgoing、commission 都是廣告上原本就有的字，讀懂廣告，就等於先拿到這幾個字。三級的有 ad、persuade、product。詞彙表沒有收錄 seller（sell 加 -er）與 stinky。\n片語：tour guide（導遊）、sister school（姊妹校）、show sb around（帶某人參觀）、by the end of the day（一天下來）、follow sb on Instagram（在 IG 上追蹤某人）、add money to an EasyCard（悠遊卡加值）、stinky tofu（臭豆腐）、high school diploma（高中畢業證書）、get from place to place（到處移動）、direct selling（直銷）、health supplements（保健食品）、live on（靠……過活）。這一篇容易拼錯的是 personality、knowledge、diploma、aggressive、commissions、lucrative 這幾個。"
+      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 121、二級 17、三級 3、四級 4、五級 1、六級 5，四級以上 10 個，占 151 個詞形的 6.6%。四級是 aggressive（積極強勢的）、boast（誇口）、diploma（畢業證書）、volunteer（自願）；五級是 commission（佣金）；六級是 escort（陪同）、lucrative（賺錢的）、mute（設成靜音）、outgoing（外向的）、supplement（補充品；health supplements 是保健食品）。其中 aggressive、diploma、escort、lucrative、outgoing、commission 都是廣告上原本就有的字，讀懂廣告，就等於先拿到這幾個字。三級的有 ad、persuade、product。詞彙表沒有收錄 seller（sell 加 -er）與 stinky。\n片語：tour guide（導遊）、sister school（姊妹校）、show sb around（帶某人參觀）、by the end of the day（一天下來）、follow sb on Instagram（在 IG 上追蹤某人）、add money to an EasyCard（悠遊卡加值）、stinky tofu（臭豆腐）、high school diploma（高中畢業證書）、get from place to place（到處移動）、direct selling（直銷）、health supplements（保健食品）、live on（靠……過活）。這一篇容易拼錯的是 personality、knowledge、diploma、aggressive、commissions、lucrative 這幾個。"
      },
      {
       "k": "體例",
@@ -30872,7 +30872,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，一級 149、二級 24、三級 8、四級 4、五級 3、六級 1，四級以上 8 個，占 189 個詞形的 4.2%。四級是 exhaust（廢氣；scooter exhaust 是機車廢氣）、grateful（感謝的）、shelter（遮蔽；take shelter 是躲雨、避難）、stripe（條紋；斑馬線上的白色標線）；五級是 nowhere（沒有地方）、pedestrian（行人）、soak（濕透，這裡用 soaked 當形容詞）；六級是 limp（一跛一跛地走）。三級的有 dust、indoors、onto、rush、shallow、slippery、spill、stormy。詞彙表沒有收錄 arcade、crosswalk、nuisance、thunderstorm。\n片語：turn into（變成）、in minutes（幾分鐘之內）、after school（放學後）、sign up for（註冊）、take shelter（躲雨）、go down（倒下）、rush out（衝出去）、help sb up（把某人扶起來）、ride off（騎走）、nothing but（只不過是）、stay indoors（待在室內）、these days（現在、近來）、offer to V（主動說要）、around the corner（在附近、巷口）、keep V-ing（持續）、wait for … to V（等……）。騎樓英文可以說 arcade 或 covered walkway；delivery rider 是外送員。這一篇容易拼錯的是 thunderstorm、pedestrians、exhaust、shallow、grateful 這幾個。"
+      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，一級 149、二級 24、三級 8、四級 4、五級 3、六級 1，四級以上 8 個，占 189 個詞形的 4.2%。四級是 exhaust（廢氣；scooter exhaust 是機車廢氣）、grateful（感謝的）、shelter（遮蔽；take shelter 是躲雨、避難）、stripe（條紋；斑馬線上的白色標線）；五級是 nowhere（沒有地方）、pedestrian（行人）、soak（濕透，這裡用 soaked 當形容詞）；六級是 limp（一跛一跛地走）。三級的有 dust、indoors、onto、rush、shallow、slippery、spill、stormy。詞彙表沒有收錄 arcade、crosswalk、nuisance、thunderstorm。\n片語：turn into（變成）、in minutes（幾分鐘之內）、after school（放學後）、sign up for（註冊）、take shelter（躲雨）、go down（倒下）、rush out（衝出去）、help sb up（把某人扶起來）、ride off（騎走）、nothing but（只不過是）、stay indoors（待在室內）、these days（現在、近來）、offer to V（主動說要）、around the corner（在附近、巷口）、keep V-ing（持續）、wait for … to V（等……）。騎樓英文可以說 arcade 或 covered walkway；delivery rider 是外送員。這一篇容易拼錯的是 thunderstorm、pedestrians、exhaust、shallow、grateful 這幾個。"
      },
      {
       "k": "體例",
@@ -31440,7 +31440,7 @@
      },
      {
       "k": "字彙拼字",
-      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，四級以上 4 個：virus（病毒）四級、doorway（門口）五級、prescribe（開藥，這裡用 prescribed）五級、cape（披風）六級。三級的有 announce、bitter、cheerful、clinic、complain、laughter、mission、powder、sip、tight。詞彙表沒有收錄 gulp（一大口）與 squeaky（聲音尖細的）；spoonful（一匙的量）是二級的 spoon 加上 -ful。\n片語：would love to V（很想）、lift a mood（讓心情好起來）、get well（病好）、bring down（使降下來）、catch the flu（得流感）、three times a day（一天三次）、push away（推開）、no matter how（不管多麼）、by heart（背下來）、put on a voice（裝出某種聲音）、trip over（絆到……而跌倒）、calm down（平靜下來）、hold one's nose（捏著鼻子）、in other words（換句話說）。這一篇容易拼錯的是 laughter、prescribed、patiently、squeaky、announced 這幾個。"
+      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，四級以上 4 個：virus（病毒）四級、doorway（門口）五級、prescribe（開藥，這裡用 prescribed）五級、cape（披風）六級。三級的有 announce、bitter、cheerful、clinic、complain、laughter、mission、powder、sip、tight。詞彙表沒有收錄 gulp（一大口）與 squeaky（聲音尖細的）；spoonful（一匙的量）是二級的 spoon 加上 -ful。\n片語：would love to V（很想）、lift a mood（讓心情好起來）、get well（病好）、bring down（使降下來）、catch the flu（得流感）、three times a day（一天三次）、push away（推開）、no matter how（不管多麼）、by heart（背下來）、put on a voice（裝出某種聲音）、trip over（絆到……而跌倒）、calm down（平靜下來）、hold one's nose（捏著鼻子）、in other words（換句話說）。這一篇容易拼錯的是 laughter、prescribed、patiently、squeaky、announced 這幾個。"
      },
      {
       "k": "體例",
@@ -32010,7 +32010,7 @@
      },
      {
       "k": "用字拼字",
-      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級數的詞形之中，四級以上 5 個：capsule（膠囊）六級、layer（層）五級、luxury（奢侈品）、hook（掛鉤）、foundation（基金會）四級，其中 capsule 與 foundation 是題目裡的字。三級的有 bubble、chat、flavor、invent、pearl、spoil、squeeze、straw。詞彙表沒有收錄 tapioca（樹薯粉）與 handlebars（機車的龍頭，通常用複數）。scooter（機車）是二級字。\n片語：get through the day（過完一天）、a thousand years from now（一千年以後）、turn red（變成紅燈）、a quarter to eight（七點四十五分）、pull on（穿上）、keep going（繼續前進）、take a break（休息一下）、take turns（輪流）、in hand（拿在手上）、turn A into B（把 A 變成 B）、leave room for（留空間給）。這一篇容易拼錯的是 capsule、foundation、luxury、handlebars、tapioca、raincoats 這幾個；flavor 是美式拼法，英式寫成 flavour。"
+      "t": "全篇逐字對過大考中心《高中英文參考詞彙表》：已標級別的詞形之中，四級以上 5 個：capsule（膠囊）六級、layer（層）五級、luxury（奢侈品）、hook（掛鉤）、foundation（基金會）四級，其中 capsule 與 foundation 是題目裡的字。三級的有 bubble、chat、flavor、invent、pearl、spoil、squeeze、straw。詞彙表沒有收錄 tapioca（樹薯粉）與 handlebars（機車的龍頭，通常用複數）。scooter（機車）是二級字。\n片語：get through the day（過完一天）、a thousand years from now（一千年以後）、turn red（變成紅燈）、a quarter to eight（七點四十五分）、pull on（穿上）、keep going（繼續前進）、take a break（休息一下）、take turns（輪流）、in hand（拿在手上）、turn A into B（把 A 變成 B）、leave room for（留空間給）。這一篇容易拼錯的是 capsule、foundation、luxury、handlebars、tapioca、raincoats 這幾個；flavor 是美式拼法，英式寫成 flavour。"
      },
      {
       "k": "體例",
@@ -35671,7 +35671,7 @@
       {
        "w": "equally",
        "zh": "平均地、平等地",
-       "src": "97年學測 Q13、98年指考參考試卷 Q1",
+       "src": "97年學測 Q13、95 課綱指考參考試卷（98 年施測） Q1",
        "srcUrl": [
         "https://staresto-create.github.io/JCEE-vocab-questions/gsat/#q-V0253",
         "https://staresto-create.github.io/JCEE-vocab-questions/zhikao/#q-ZK0334"

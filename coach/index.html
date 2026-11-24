@@ -164,6 +164,8 @@ details[open]:not(.sh) > summary::after{content:"－ 收合" !important;}
 </main>
 
 <script>
+var REFN={E115_GSAT_REF:'115 學年度起適用學測參考試卷',E111_GSAT_REF:'111 學年度起適用學測參考試卷',E107_GSAT_REF:'107 年起施測學測參考試卷',E99_GSAT_REF99:'99 課綱學測參考試卷（102 年施測）',E95_GSAT_REF95:'95 課綱學測參考試卷（98 年施測）'};
+
 /* ────────────────────────────────────────────────────────────
    兩段任務對照表
    題幹是一整段中文，程式切不準，所以逐題人工讀出兩段的任務。
@@ -215,7 +217,7 @@ var DEV_BLOCK =
 
 function buildPrompt(item, task, lv){
   var pic = task.pic;
-  var title = item.year + " 學年度" + (item.exam === "學測" ? "學科能力測驗" : item.exam);
+  var title = REFN[item.id] || (item.year + " 學年度" + (item.exam === "學測" ? "學科能力測驗" : item.exam));
   var L = [];
   L.push(HEAD_TAIL.intro);
   L.push("");
@@ -300,7 +302,7 @@ fetch("../data/prompts.json")
       b.className = "q"; b.type = "button"; b.setAttribute("aria-pressed","false");
       b.dataset.id = it.id;
       var short = it.prompt.replace(/\s+/g,"").slice(0,26) + "…";
-      b.innerHTML = "<b>" + it.year + " " + it.exam + "</b>" + short;
+      b.innerHTML = "<b>" + (REFN[it.id] || (it.year + " " + it.exam)) + "</b>" + short;
       b.addEventListener("click", function(){
         curId = it.id;
         Array.prototype.forEach.call(grid.children, function(c){

@@ -54,6 +54,8 @@ td.ck,td.yn,th.yn,th.ck{width:14mm;text-align:center}
 </div>
 <div id="stage"><div id="scaler"><div id="sheets"></div></div></div>
 <script>
+var REFN={E115_GSAT_REF:'115 學年度起適用學測參考試卷',E111_GSAT_REF:'111 學年度起適用學測參考試卷',E107_GSAT_REF:'107 年起施測學測參考試卷',E99_GSAT_REF99:'99 課綱學測參考試卷（102 年施測）',E95_GSAT_REF95:'95 課綱學測參考試卷（98 年施測）'};
+
 (function(){
   var $=function(id){return document.getElementById(id)};
   var ITEMS=Object.create(null),ORDER=[],CUR=null,MODE=true;
@@ -158,7 +160,7 @@ td.ck,td.yn,th.yn,th.ck{width:14mm;text-align:center}
   window.addEventListener('resize',resize);
   fetch('../data/prompts.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
     d.items.forEach(function(x){
-      ITEMS[x.id]={id:x.id,title:x.isSelfMade?('本題庫自編 '+String(x.id).replace('SELF','')):(x.year+' '+x.exam),prompt:x.prompt,year:x.year,self:!!x.isSelfMade,hasImage:!!x.hasImage,imgs:(x.images||[]).map(function(i){return i.png||i.webp}),wordBank:x.wordBank,sameAs:x.sameAs};
+      ITEMS[x.id]={id:x.id,title:x.isSelfMade?('本題庫自編 '+String(x.id).replace('SELF','')):(REFN[x.id]||(x.year+' '+x.exam)),prompt:x.prompt,year:x.year,self:!!x.isSelfMade,hasImage:!!x.hasImage,imgs:(x.images||[]).map(function(i){return i.png||i.webp}),wordBank:x.wordBank,sameAs:x.sameAs};
       ORDER.push(x.id);
     });
     var sel=$('pick');
