@@ -13,7 +13,7 @@
    "hasImage": true,
    "genre": [
     "描述文",
-    "論說文"
+    "說明文"
    ],
    "theme": [
     "家庭與日常生活"
@@ -745,6 +745,7 @@
    "promptFormat": "圖片",
    "hasImage": true,
    "genre": [
+    "描述文",
     "論說文",
     "記敘文"
    ],
@@ -2707,6 +2708,7 @@
    "promptFormat": "圖片",
    "hasImage": true,
    "genre": [
+    "描述文",
     "論說文"
    ],
    "theme": [
