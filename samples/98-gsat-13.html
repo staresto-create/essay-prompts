@@ -227,7 +227,7 @@ function g(i){return document.getElementById(i).value}
 document.getElementById('cp').addEventListener('click',function(){
  var m=document.getElementById('cpm'),box=document.getElementById('cpbox');
  if(!g('mine').trim()){m.textContent='請先寫好段落再複製';return}
-  var o='主題句：'+g('o1')+'\n'+'做法一：'+g('o2')+'\n'+'做法一的細節：'+g('o3')+'\n'+'做法二：'+g('o4')+'\n'+'做法二的細節：'+g('o5')+'\n'+'影響或感受：'+g('o6')+'\n'+'學到的事：'+g('o7')+'\n'+'結論句：'+g('o8');
+  var o='主題句：'+g('o1')+'\n'+'做法或發展一：'+g('o2')+'\n'+'做法或發展一的細節：'+g('o3')+'\n'+'做法或發展二：'+g('o4')+'\n'+'做法或發展二的細節：'+g('o5')+'\n'+'影響或感受：'+g('o6')+'\n'+'學到的事：'+g('o7')+'\n'+'結論句：'+g('o8');
  var t='你是高中英文老師。請檢查下面這段學生寫的英文。題目：圖片是房屋倒塌的場景，一位戴斗笠的人走過廢墟。看圖寫事件的第 2 段，要合理說明災後接下來可能會發生什麼事，或者未來該做些什麼，並和第 1 段寫的前因與現況連起來。請只做這幾件事：1. 標出有問題的句子，說明問題在哪裡（文法、用字或不通順）。2. 看這一段有沒有扣住題目、每一句是否往同一個方向寫、句子之間接得順不順，指出哪裡不連貫。3. 不要直接給改好的句子，也不要打分數。4. 最後問學生一個問題，引導他自己修改。\n\n學生的大綱：\n'+o+'\n\n學生的段落：\n'+g('mine');
  function fallback(){box.value=t;box.style.display='block';box.focus();box.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}m.textContent=ok?'已複製':'無法自動複製，請長按下面的文字框，選取全部後複製'}
  try{navigator.clipboard.writeText(t).then(function(){box.style.display='none';m.textContent='已複製'},fallback)}catch(e){fallback()}});
