@@ -49,7 +49,7 @@ a{color:#1d5f8a}
 .st{display:inline-block;font-size:.78rem;border-radius:4px;padding:0 .4em;margin-left:.4em;vertical-align:.1em;white-space:nowrap}
 .st.add{background:#e8f1fb;color:#1d4f80;border:1px solid #b5cfe8}.st.ok{background:#e6efe8;color:#1b4332;border:1px solid #b7d3c0}.imp .lb{font-weight:700;color:#2d6a4f}
 .tpl .en{overflow-wrap:anywhere}
-.dg .tag .pl{padding:.3em .25em;margin:-.3em -.25em}.dg .tag .pl:focus-visible{outline:2px solid #1d5f8a}</style></head><body><main>
+.dg .tag .pl{padding:.3em .25em;margin:-.3em -.25em}.dg .tag .pl:focus-visible{outline:2px solid #1d5f8a}.btn.jlink{display:inline-flex;align-items:center;text-decoration:none;color:#fff}.btn.jlink:focus-visible{outline:3px solid #1d5f8a;outline-offset:2px}@media print{#jutor{display:none}}</style></head><body><main>
 <p class="sub"><a href="index.html">歷屆作文佳作</a>・<a href="100-gsat.html">100 學測英文作文佳作</a>・佳作 1</p>
 <h1>100 學測英文作文佳作 1：分析與練習</h1>
 <p class="note">原卷連結、大考中心的評語和修改建議，請看<a href="100-gsat.html#e1">佳作 1 的評語與修改建議（另一頁）</a>。本頁是文章分析與寫作練習；建議先看題目要求，讀段落架構，做寫法練習，再看單字和句型，最後自己寫一段。</p>
@@ -248,6 +248,13 @@ a{color:#1d5f8a}
 <div class="p"><b>第四步：請 AI 幫你看</b><br><button class="btn" id="cp">複製檢查指令</button> <span id="cpm" role="status"></span>
 <textarea id="cpbox" readonly aria-label="檢查指令全文，請自己選取複製"></textarea>
 <p style="font-size:.9rem">指令會請 ChatGPT 或 Gemini 這類 AI 標出有問題的句子並說明原因，也會看段落是否扣題、連貫，但不改寫句子、不打分數。複製的內容包含檢查指令、你的大綱和段落，請自己貼到 AI 的輸入框。AI 的意見可能有錯，只能當參考，不代表大考中心的評分。</p></div>
+<div class="p" id="jutor"><b>站外資源：均一 Jutor 學測英文作文批改</b><br>
+想請 AI 批改自己寫的作文，可以用均一的 Jutor。這是站外連結，本題庫與均一沒有合作關係。<br>
+要用均一帳號登入（可用 Google、LINE、Facebook）。Jutor 可免費使用，部分 AI 功能有使用上限，以均一的規定為準。<br>
+進去後選「學測歷屆試題」，再選年份（這一題是「100 學測」）。<br>
+拍照上傳手寫稿前，請先遮住姓名、班級、座號，作文裡也不要寫真實姓名；請只上傳自己寫的作文。AI 的意見可能有錯，只能當參考。<br>
+<span class="jx"><a class="btn jlink" href="https://www.jutor.ai/jutor/writing" target="_blank" rel="noopener">前往 Jutor 學測英文作文批改<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">（另開新分頁）</span> <span aria-hidden="true">&nbsp;↗</span></a><br>
+<span style="font-size:.9rem">兩個連結都會另開新分頁。</span> <a href="https://www.junyiacademy.org/next/about/policy/" target="_blank" rel="noopener" style="display:inline-block;padding:11px 0;font-size:.9rem">均一使用條款<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">（另開新分頁）</span></a></span></div>
 <div class="pn"><a href="100-gsat.html#e1">回到佳作 1 的評語與修改建議</a><a href="100-gsat-2.html">下一篇（佳作 2）→</a></div>
 </main><script>
 document.querySelectorAll('[data-ans]').forEach(function(b){b.addEventListener('click',function(){var a=document.getElementById(b.dataset.ans);if(!b.dataset.t)b.dataset.t=b.textContent;a.classList.toggle('on');var on=a.classList.contains('on');b.setAttribute('aria-expanded',on?'true':'false');b.textContent=on?(/^r/.test(b.dataset.ans)?'收合說明':'收起答案'):b.dataset.t})});
