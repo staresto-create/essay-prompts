@@ -93,6 +93,9 @@ dl.q dd{margin:0;color:var(--soft);font-size:14px}
 .qd{background:var(--card);border:1px solid var(--rule);margin:16px 0;padding:0 16px}
 .qd summary{cursor:pointer;padding:12px 0;font-weight:700}
 .qd[open] summary{border-bottom:1px solid var(--rule2);margin-bottom:6px}
+.qd dt a{display:inline-block;padding:8px 0}
+a.chip{text-decoration:none;color:var(--ink)}
+a.chip:hover{border-color:var(--seal);color:var(--seal)}
 .qd .small{margin:8px 0 12px}
 .rest{font-size:14px;color:var(--soft);margin:10px 0 0}
 footer{margin-top:40px;font-size:13px;color:var(--soft)}
@@ -111,9 +114,9 @@ footer{margin-top:40px;font-size:13px;color:var(--soft)}
 <div class="wrap">
 <nav class="site" aria-label="同一站"><div class="back"><a href="../">← 回歷屆英文作文題目索引</a></div><span class="lab">同一站</span><a class="c" href="../">歷屆題目</a><a class="c" href="../practice/">作文練習題型</a><a class="c" href="../samples/">歷屆佳作與評語</a><a class="c" href="../modules/">三種寫法</a></nav>
 <header class="masthead">
-  <p class="sub">歷屆作文題目索引　學測英文作文</p>
+  <p class="sub">歷屆英文作文題目索引　學測英文作文</p>
   <h1>這題屬於哪一類？</h1>
-  <p class="standfirst">拿到作文題目，先照著題目讀，分三步：題目給你什麼、兩段各要你做什麼、這題屬於哪幾項任務詞。「任務詞」就是題目要你在一段裡完成的事。頁面會列出任務相同的歷屆試題，點連結可以看作文站的那一題。</p>
+  <p class="standfirst">拿到作文題目，可以分三步讀題目：題目給你什麼、兩段各要你做什麼、這題屬於哪幾項任務詞。「任務詞」就是題目要你在一段裡完成的事。頁面會列出任務相同的歷屆試題，點連結可以看作文站的那一題。</p>
   <p class="small">目前整理 111 至 115 年。分類由本題庫自行訂定，不是大考中心的分類。</p>
 </header>
 
@@ -186,6 +189,7 @@ var sel=[{},{}]; var kind="img";
 
 function $(id){return document.getElementById(id)}
 function chip(t,cls){return '<span class="chip'+(cls?' '+cls:'')+'"><b>'+(cls==='hit'?'✓ ':'')+t+'</b>'+TASKS[t][0]+'</span>'}
+function chipLink(t){return '<a class="chip" href="../tasks/#t'+t+'"><b>'+t+'</b>'+TASKS[t][0]+'</a>'}
 function list(o){return Object.keys(o).map(Number).sort(function(a,b){return a-b})}
 
 /* 建立第 2 步的列 */
@@ -215,10 +219,10 @@ function render(){
   $("count").textContent=ut.length?("已勾 "+(list(sel[0]).length+list(sel[1]).length)+" 格"):"";
   var out=$("out");
   if(!ut.length){out.innerHTML='<div class="empty">在第 2 步勾好之後，結果會出現在這裡。</div>';save();return}
-  var h='<div class="mine"><b>你勾的題目要求</b>';
+  var h='<div class="mine"><b>你勾的題目要求</b><span class="small">　點任務詞，可以看它要回答什麼</span>';
   [0,1].forEach(function(i){
     var l=list(sel[i]);
-    h+='<div class="pline"><div class="lab">'+LAB[i]+'</div><div>'+(l.length?'<div class="chips">'+l.map(function(t){return chip(t)}).join('')+'</div>':'<p class="small">還沒勾選</p>')+'</div></div>';
+    h+='<div class="pline"><div class="lab">'+LAB[i]+'</div><div>'+(l.length?'<div class="chips">'+l.map(function(t){return chipLink(t)}).join('')+'</div>':'<p class="small">還沒勾選</p>')+'</div></div>';
   });
   h+='</div>';
   var qdl='<details class="qd"><summary>各項任務詞要回答什麼</summary><dl class="q">'+ut.map(function(t){return '<dt><span>'+t+'</span><a href="../tasks/#t'+t+'">'+TASKS[t][0]+'</a></dt><dd>要回答的問題：'+TASKS[t][1]+'</dd>'}).join('')+'</dl><p class="small">任務詞前面的數字是編號。點任務詞，可以看這項任務詞出現在哪些題目、題目有什麼限制。11 項任務詞的完整說明，在<a href="../tasks/">「學測英文作文，我要會寫什麼？」</a>。</p></details>';
@@ -240,7 +244,7 @@ function render(){
     var chosen=[list(sel[0]).length?0:null,list(sel[1]).length?1:null].filter(function(x){return x!==null});
     if(r.exact.length&&r.exact.length===chosen.length){tag=chosen.length===2?'兩段任務都相同':LAB[chosen[0]]+'任務相同'}
     else if(r.exact.length){tag=LAB[r.exact[0]]+'任務相同'}
-    else{tag='有 '+r.shared+' 項任務詞相同（段落不一定相同）'}
+    else{var sp=Y.p.some(function(p,i){return list(sel[i]).some(function(t){return p[1].indexOf(t)>-1})});tag='有 '+r.shared+' 項任務詞相同，在'+(sp?'同一段':'不同段')}
     h+='<article class="res"><h3>'+Y.y+' 學年度<span class="small">'+Y.th+'</span><a href="'+BASE+'E'+Y.y+'_GSAT" target="_blank" rel="noopener">到作文站看這一題</a><span class="tag">'+tag+'</span></h3>';
     Y.p.forEach(function(p,i){
       h+='<div class="pline"><div class="lab">'+LAB[i]+'</div><div><p>'+p[0]+'</p><div class="chips">'+p[1].map(function(t){return chip(t,u[t]?'hit':'dim')}).join('')+'</div></div></div>';
