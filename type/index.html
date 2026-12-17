@@ -113,8 +113,8 @@ footer{margin-top:40px;font-size:13px;color:var(--soft)}
 <header class="masthead">
   <p class="sub">歷屆作文題目索引　學測英文作文</p>
   <h1>這題屬於哪一類？</h1>
-  <p class="standfirst">拿到作文題目，先照著題目讀，分三步：題目給你什麼、兩段各要你做什麼、這題屬於哪幾項任務詞。「任務詞」就是題目要你在一段裡完成的事。頁面會列出任務相同的歷屆試題，點連結可以看作文站上的那一題。</p>
-  <p class="small">目前整理 111 至 115 年。分類由本站自行訂定，不是大考中心的分類。</p>
+  <p class="standfirst">拿到作文題目，先照著題目讀，分三步：題目給你什麼、兩段各要你做什麼、這題屬於哪幾項任務詞。「任務詞」就是題目要你在一段裡完成的事。頁面會列出任務相同的歷屆試題，點連結可以看作文站的那一題。</p>
+  <p class="small">目前整理 111 至 115 年。分類由本題庫自行訂定，不是大考中心的分類。</p>
 </header>
 
 <section id="s1">
@@ -155,7 +155,7 @@ var TASKS={
  5:["說明原因","人們為什麼這麼做？這個現象為什麼會發生？"],
  6:["說明可能的影響","這個現象可能帶來什麼影響？"],
  7:["舉例說明","可以用什麼例子說明？"],
- 8:["說明功能、特質或能力","它有什麼用？有什麼特點？能做什麼？"],
+ 8:["說明功能、特質或能力","有什麼用？有什麼特點？能做什麼？"],
  9:["敘述經驗","我有什麼相關經驗？題目允許時，也可以寫親友的經驗。"],
  10:["說明問題並提出解決方法","可能造成什麼誤會或困擾？可以怎麼化解？"],
  11:["說明如何分工合作解決問題","我和機器人各自負責什麼？怎麼合作解決這個問題？"]
@@ -221,7 +221,7 @@ function render(){
     h+='<div class="pline"><div class="lab">'+LAB[i]+'</div><div>'+(l.length?'<div class="chips">'+l.map(function(t){return chip(t)}).join('')+'</div>':'<p class="small">還沒勾選</p>')+'</div></div>';
   });
   h+='</div>';
-  var qdl='<details class="qd"><summary>各項任務詞要回答什麼</summary><dl class="q">'+ut.map(function(t){return '<dt><span>'+t+'</span>'+TASKS[t][0]+'</dt><dd>要回答的問題：'+TASKS[t][1]+'</dd>'}).join('')+'</dl><p class="small">任務詞前面的數字是編號。</p></details>';
+  var qdl='<details class="qd"><summary>各項任務詞要回答什麼</summary><dl class="q">'+ut.map(function(t){return '<dt><span>'+t+'</span><a href="../tasks/#t'+t+'">'+TASKS[t][0]+'</a></dt><dd>要回答的問題：'+TASKS[t][1]+'</dd>'}).join('')+'</dl><p class="small">任務詞前面的數字是編號。點任務詞，可以看這項任務詞出現在哪些題目、題目有什麼限制。11 項任務詞的完整說明，在<a href="../tasks/">「學測英文作文，我要會寫什麼？」</a>。</p></details>';
   /* 歷屆試題 */
   var res=YEARS.map(function(Y){
     var sharedSet={}, exact=[];
