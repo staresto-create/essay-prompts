@@ -1,6 +1,6 @@
 {
  "version": "1.0",
- "updated": "2026-11-27",
+ "updated": "2026-12-18",
  "count": 67,
  "items": [
   {
@@ -26878,6 +26878,18 @@
    "listening": {
     "note": "這是英式口語討論，拿來練習聽力、蒐集想法很好，但口語的用字與語氣和書面作文不同，句子不要照抄。內容屬於 BBC，本題庫只連結、不轉錄。連結若失效，到 BBC Learning English 的 6 Minute English 節目頁，或用節目名加上該集標題搜尋，通常都找得到。官方頁上除了逐字稿和字彙表，還有影片版、可以下載列印的練習單與音檔。BBC 官方把這個節目標為 Intermediate level。同一個頁面上還有 Real Easy English，是官方為了覺得這個節目太難的人準備的，如果聽起來吃力，可以先從 Real Easy English 開始。",
     "items": [
+     {
+      "title": "How to enjoy winter",
+      "series": "BBC 6 Minute English",
+      "date": "2026-12-17",
+      "length": "6 分 52 秒",
+      "blurb": "談為什麼很多人冬天心情低落、容易疲倦，有些人甚至會出現季節性情緒失調（seasonal affective disorder，簡稱 SAD）。專家並不確定原因，不過日照量似乎是重點之一：離赤道遠的國家冬天白天短，曬到的太陽少，維生素 D 也跟著變少。節目接著引用 BBC Radio 4 節目《Winter Well》中，健康心理學家 Kari Leibowitz（《How to Winter》作者）的談話。她說自己從前討厭冬天。她在研究中到過挪威等冬天比英國更嚴寒的國家，發現當地人欣然接受冬天，除了滑雪，也會圍坐在火邊、在燭光下吃飯。很多人覺得冬天也該自己忍過去，一年到頭做事都要一樣有效率。她認為這其實是錯誤的想法（fallacy）：其他生物，不管是植物還是動物，到了冬天都會改變行為、慢下來。主持人 Beth 最後歸納出三個做法：放慢步調、享受只有冬天才能做的事、好好休息，Kari 認為這些都有幫助。這一題要寫情緒低落時最常用哪種方法幫自己度過低潮，這集只談冬天的低落，範圍比題目窄，不過放慢步調、好好休息這些做法，都可以拿來寫這一題。 節目最後整理的詞彙有 reformed、-centric、limiting、tough it out、productive、fallacy。",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+      "urlLabel": "BBC 官方頁（含逐字稿、字彙表、練習題）",
+      "alt": "https://podcasts.apple.com/podcast/id262026947?i=1000808004633",
+      "altLabel": "Apple Podcasts",
+      "checked": "2026 年 12 月"
+     },
      {
       "title": "Why are we all so stressed?",
       "series": "BBC 6 Minute English",
