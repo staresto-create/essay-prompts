@@ -14427,7 +14427,7 @@
        {
         "zh": "世界衛生組織建議青少年每天至少做一小時中等到激烈強度的運動。",
         "en": "The World Health Organization recommends that teenagers get at least an hour of moderate to vigorous exercise every day.",
-        "hint": "recommend that 後面的動詞用原形（get），不隨主詞加 s。",
+        "hint": "recommend that 後面的動詞用原形（get），因為省略了 should，不隨主詞加 s。",
         "covers": [
          "moderate"
         ],
